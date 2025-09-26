@@ -1,0 +1,1238 @@
+(How) Do Language Models Track State? — Belinda Z. Li, Zifan Carl Guo, Jacob Andreas
+Key: IKZAD6Q3
+  1. Comment: 21 pages, 17 figures, 1 table. Code: http://github.com/belindal/state-tracking
+
+A 20-Year Community Roadmap for Artificial Intelligence Research in the US — Yolanda Gil, Bart Selman
+Key: R9V3LVUN
+  1. Comment: A Computing Community Consortium (CCC) workshop report, 109 pages
+
+A Coarse-to-fine Cascaded Evidence-Distillation Neural Network for Explainable Fake News Detection — Zhiwei Yang, Jing Ma, Hechang Chen, Hongzhan Lin, Ziyang Luo, Yi Chang
+Key: Q5Y3YF4V
+  1. Comment: Accepted by COLING 2022. The 29th International Conference on Computational Linguistics, Gyeongju, Republic of Korea
+
+A Constructive Prediction of the Generalization Error Across Scales — Jonathan S. Rosenfeld, Amir Rosenfeld, Yonatan Belinkov, Nir Shavit
+Key: UGANYWHS
+  1. Comment: ICLR 2020
+
+A Definition of Continual Reinforcement Learning — David Abel, André Barreto, Benjamin Van Roy, Doina Precup, Hado van Hasselt, Satinder Singh
+Key: 7ZPN2MSU
+  1. Comment: NeurIPS 2023
+
+A Generalist Neural Algorithmic Learner — Borja Ibarz, Vitaly Kurin, George Papamakarios, Kyriacos Nikiforou, Mehdi Bennani, Róbert Csordás, Andrew Dudzik, Matko Bošnjak, Alex Vitvitskyi, Yulia Rubanova, Andreea Deac, Beatrice Bevilacqua, Yaroslav Ganin, Charles Blundell, Petar Veličković
+Key: CNXDUTSX
+  1. Comment: 20 pages, 10 figures
+
+A Natural Language Corpus of Common Grounding under Continuous and Partially-Observable Context — Takuma Udagawa, Akiko Aizawa
+Key: FTZ6BDTC
+  1. Comment: AAAI 2019
+
+A Re-evaluation of Knowledge Graph Completion Methods — Zhiqing Sun, Shikhar Vashishth, Soumya Sanyal, Partha Talukdar, Yiming Yang
+Key: U4VG6YU4
+  1. Comment: Accepted at ACL 2020
+
+A Semantic Loss Function for Deep Learning with Symbolic Knowledge — Jingyi Xu, Zilu Zhang, Tal Friedman, Yitao Liang, Guy Van den Broeck
+Key: H96FXRTN
+  1. Comment: This version appears in the Proceedings of the 35th International Conference on Machine Learning (ICML 2018)
+
+A Survey on Knowledge Graphs: Representation, Acquisition and Applications — Shaoxiong Ji, Shirui Pan, Erik Cambria, Pekka Marttinen, Philip S. Yu
+Key: QWWMQMPN
+  1. Comment: 25 pages, 10 figures, 9 tables
+
+Abductive Commonsense Reasoning — Chandra Bhagavatula, Ronan Le Bras, Chaitanya Malaviya, Keisuke Sakaguchi, Ari Holtzman, Hannah Rashkin, Doug Downey, Scott Wen-tau Yih, Yejin Choi
+Key: I6KDVC2Z
+  1. Comment: ICLR 2020 Camera Ready
+
+Abstract Visual Reasoning with Tangram Shapes — Anya Ji, Noriyuki Kojima, Noah Rush, Alane Suhr, Wai Keen Vong, Robert D. Hawkins, Yoav Artzi
+Key: UTZ3ZAP6
+  1. Comment: EMNLP 2022 long paper
+
+Adaptive Chameleon or Stubborn Sloth: Revealing the Behavior of Large Language Models in Knowledge Conflicts — Jian Xie, Kai Zhang, Jiangjie Chen, Renze Lou, Yu Su
+Key: 4Y6PUF2E
+  1. Comment: Work in progress
+
+Adversarial Training for Large Neural Language Models — Xiaodong Liu, Hao Cheng, Pengcheng He, Weizhu Chen, Yu Wang, Hoifung Poon, Jianfeng Gao
+Key: JACKLNKZ
+  1. Comment: 13 pages, 9 tables, 2 figures
+
+AgentBench: Evaluating LLMs as Agents — Xiao Liu, Hao Yu, Hanchen Zhang, Yifan Xu, Xuanyu Lei, Hanyu Lai, Yu Gu, Hangliang Ding, Kaiwen Men, Kejuan Yang, Shudan Zhang, Xiang Deng, Aohan Zeng, Zhengxiao Du, Chenhui Zhang, Sheng Shen, Tianjun Zhang, Yu Su, Huan Sun, Minlie Huang, Yuxiao Dong, Jie Tang
+Key: M4K9VP2B
+  1. Comment: 38 pages
+
+Agents: An Open-source Framework for Autonomous Language Agents — Wangchunshu Zhou, Yuchen Eleanor Jiang, Long Li, Jialong Wu, Tiannan Wang, Shi Qiu, Jintian Zhang, Jing Chen, Ruipu Wu, Shuai Wang, Shiding Zhu, Jiyu Chen, Wentao Zhang, Ningyu Zhang, Huajun Chen, Peng Cui, Mrinmaya Sachan
+Key: V9D874C6
+  1. Comment: Code available at https://github.com/aiwaves-cn/agents
+
+AI and the Everything in the Whole Wide World Benchmark — Inioluwa Deborah Raji, Emily M. Bender, Amandalynne Paullada, Emily Denton, Alex Hanna
+Key: LNG7DCN2
+  1. Comment: Accepted in NeurIPS 2021 Benchmarks and Datasets track
+
+An Empirical Study on Robustness to Spurious Correlations using Pre-trained Language Models — Lifu Tu, Garima Lalwani, Spandana Gella, He He
+Key: VYQ6W4E3
+  1. Comment: Accepted to TACL 2020
+
+An Explanation of In-context Learning as Implicit Bayesian Inference — Sang Michael Xie, Aditi Raghunathan, Percy Liang, Tengyu Ma
+Key: RHZX7WGS
+  1. Comment: ICLR 2022
+
+An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale — Alexey Dosovitskiy, Lucas Beyer, Alexander Kolesnikov, Dirk Weissenborn, Xiaohua Zhai, Thomas Unterthiner, Mostafa Dehghani, Matthias Minderer, Georg Heigold, Sylvain Gelly, Jakob Uszkoreit, Neil Houlsby
+Key: KX3MSPAW
+  1. Comment: Fine-tuning code and pre-trained models are available at https://github.com/google-research/vision_transformer. ICLR camera-ready version with 2 small modifications: 1) Added a discussion of CLS vs GAP classifier in the appendix, 2) Fixed an error in exaFLOPs computation in Figure 5 and Table 6 (relative performance of models is basically not affected)
+
+An Open Review of OpenReview: A Critical Analysis of the Machine Learning Conference Review Process — David Tran, Alex Valtchanov, Keshav Ganapathy, Raymond Feng, Eric Slud, Micah Goldblum, Tom Goldstein
+Key: FQHAEA7R
+  1. Comment: 19 pages, 6 Figures
+
+Annotation Artifacts in Natural Language Inference Data — Suchin Gururangan, Swabha Swayamdipta, Omer Levy, Roy Schwartz, Samuel R. Bowman, Noah A. Smith
+Key: KI4JD8JT
+  1. Comment: 6 pages, 1 figure, NAACL 2018
+
+Answerer in Questioner's Mind: Information Theoretic Approach to Goal-Oriented Visual Dialog — Sang-Woo Lee, Yu-Jung Heo, Byoung-Tak Zhang
+Key: RKTJPFZZ
+  1. Comment: Selected for a spotlight presentation at NIPS, 2018. Camera ready version
+
+Assisting in Writing Wikipedia-like Articles From Scratch with Large Language Models — Yijia Shao, Yucheng Jiang, Theodore A. Kanell, Peter Xu, Omar Khattab, Monica S. Lam
+Key: BKYW22XP
+  1. Comment: 27 pages, NAACL 2024 Main Conference
+
+Astute RAG: Overcoming Imperfect Retrieval Augmentation and Knowledge Conflicts for Large Language Models — Fei Wang, Xingchen Wan, Ruoxi Sun, Jiefeng Chen, Sercan Ö Arık
+Key: G6EBHI3A
+  1. Comment: Preprint
+
+Attacking Open-domain Question Answering by Injecting Misinformation — Liangming Pan, Wenhu Chen, Min-Yen Kan, William Yang Wang
+Key: WR9PXK99
+  1. Comment: AACL-IJCNLP 2023 (main conference, long paper)
+
+Attention Is All You Need — Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N Gomez, Łukasz Kaiser, Illia Polosukhin
+Key: WXMBL9C8
+  1. Extracted Annotations
+big model use a larger dropout
+(note on p. 9)
+
+Automatically Correcting Large Language Models: Surveying the landscape of diverse self-correction strategies — Liangming Pan, Michael Saxon, Wenda Xu, Deepak Nathani, Xinyi Wang, William Yang Wang
+Key: 4QVARKVE
+  1. Comment: Work in Progress. Version 2
+
+AutoPrompt: Eliciting Knowledge from Language Models with Automatically Generated Prompts — Taylor Shin, Yasaman Razeghi, Robert L. Logan IV, Eric Wallace, Sameer Singh
+Key: NLJX8GSN
+  1. Comment: EMNLP 2020
+
+Autoregressive Entity Retrieval — Nicola De Cao, Gautier Izacard, Sebastian Riedel, Fabio Petroni
+Key: 4LUBYVNX
+  1. Comment: Accepted (spotlight) at International Conference on Learning Representations (ICLR) 2021. Code at https://github.com/facebookresearch/GENRE. 20 pages, 9 figures, 8 tables
+
+Autoregressive Search Engines: Generating Substrings as Document Identifiers — Michele Bevilacqua, Giuseppe Ottaviano, Patrick Lewis, Wen-tau Yih, Sebastian Riedel, Fabio Petroni
+Key: RWB7CUBL
+  1. Comment: 9 pages
+
+Back to the Future: Unsupervised Backprop-based Decoding for Counterfactual and Abductive Commonsense Reasoning — Lianhui Qin, Vered Shwartz, Peter West, Chandra Bhagavatula, Jena Hwang, Ronan Le Bras, Antoine Bosselut, Yejin Choi
+Key: V2KZWNDT
+  1. Comment: EMNLP 2020
+
+Bad Actor, Good Advisor: Exploring the Role of Large Language Models in Fake News Detection — Beizhe Hu, Qiang Sheng, Juan Cao, Yuhui Shi, Yang Li, Danding Wang, Peng Qi
+Key: AAC4XTR8
+  1. Comment: 16 pages, 5 figures, and 9 tables. To appear at AAAI 2024
+
+BAGEL: Bootstrapping Agents by Guiding Exploration with Language — Shikhar Murty, Christopher Manning, Peter Shaw, Mandar Joshi, Kenton Lee
+Key: MJHIP2I2
+  1. Comment: ICML 2024 Camera ready version
+
+BALROG: Benchmarking Agentic LLM and VLM Reasoning On Games — Davide Paglieri, Bartłomiej Cupiał, Samuel Coward, Ulyana Piterbarg, Maciej Wolczyk, Akbir Khan, Eduardo Pignatelli, Łukasz Kuciński, Lerrel Pinto, Rob Fergus, Jakob Nicolaus Foerster, Jack Parker-Holder, Tim Rocktäschel
+Key: VMB7NVFA
+  1. Comment: Preprint, under review
+
+Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models — Aarohi Srivastava, Abhinav Rastogi, Abhishek Rao, Abu Awal Md Shoeb, Abubakar Abid, Adam Fisch, Adam R. Brown, Adam Santoro, Aditya Gupta, Adrià Garriga-Alonso, Agnieszka Kluska, Aitor Lewkowycz, Akshat Agarwal, Alethea Power, Alex Ray, Alex Warstadt, Alexander W. Kocurek, Ali Safaya, Ali Tazarv, Alice Xiang, Alicia Parrish, Allen Nie, Aman Hussain, Amanda Askell, Amanda Dsouza, Ambrose Slone, Ameet Rahane, Anantharaman S. Iyer, Anders Andreassen, Andrea Madotto, Andrea Santilli, Andreas Stuhlmüller, Andrew Dai, Andrew La, Andrew Lampinen, Andy Zou, Angela Jiang, Angelica Chen, Anh Vuong, Animesh Gupta, Anna Gottardi, Antonio Norelli, Anu Venkatesh, Arash Gholamidavoodi, Arfa Tabassum, Arul Menezes, Arun Kirubarajan, Asher Mullokandov, Ashish Sabharwal, Austin Herrick, Avia Efrat, Aykut Erdem, Ayla Karakaş, B. Ryan Roberts, Bao Sheng Loe, Barret Zoph, Bartłomiej Bojanowski, Batuhan Özyurt, Behnam Hedayatnia, Behnam Neyshabur, Benjamin Inden, Benno Stein, Berk Ekmekci, Bill Yuchen Lin, Blake Howald, Cameron Diao, Cameron Dour, Catherine Stinson, Cedrick Argueta, César Ferri Ramírez, Chandan Singh, Charles Rathkopf, Chenlin Meng, Chitta Baral, Chiyu Wu, Chris Callison-Burch, Chris Waites, Christian Voigt, Christopher D. Manning, Christopher Potts, Cindy Ramirez, Clara E. Rivera, Clemencia Siro, Colin Raffel, Courtney Ashcraft, Cristina Garbacea, Damien Sileo, Dan Garrette, Dan Hendrycks, Dan Kilman, Dan Roth, Daniel Freeman, Daniel Khashabi, Daniel Levy, Daniel Moseguí González, Danielle Perszyk, Danny Hernandez, Danqi Chen, Daphne Ippolito, Dar Gilboa, David Dohan, David Drakard, David Jurgens, Debajyoti Datta, Deep Ganguli, Denis Emelin, Denis Kleyko, Deniz Yuret, Derek Chen, Derek Tam, Dieuwke Hupkes, Diganta Misra, Dilyar Buzan, Dimitri Coelho Mollo, Diyi Yang, Dong-Ho Lee, Ekaterina Shutova, Ekin Dogus Cubuk, Elad Segal, Eleanor Hagerman, Elizabeth Barnes, Elizabeth Donoway, Ellie Pavlick, Emanuele Rodola, Emma Lam, Eric Chu, Eric Tang, Erkut Erdem, Ernie Chang, Ethan A. Chi, Ethan Dyer, Ethan Jerzak, Ethan Kim, Eunice Engefu Manyasi, Evgenii Zheltonozhskii, Fanyue Xia, Fatemeh Siar, Fernando Martínez-Plumed, Francesca Happé, Francois Chollet, Frieda Rong, Gaurav Mishra, Genta Indra Winata, Gerard de Melo, Germán Kruszewski, Giambattista Parascandolo, Giorgio Mariani, Gloria Wang, Gonzalo Jaimovitch-López, Gregor Betz, Guy Gur-Ari, Hana Galijasevic, Hannah Kim, Hannah Rashkin, Hannaneh Hajishirzi, Harsh Mehta, Hayden Bogar, Henry Shevlin, Hinrich Schütze, Hiromu Yakura, Hongming Zhang, Hugh Mee Wong, Ian Ng, Isaac Noble, Jaap Jumelet, Jack Geissinger, Jackson Kernion, Jacob Hilton, Jaehoon Lee, Jaime Fernández Fisac, James B. Simon, James Koppel, James Zheng, James Zou, Jan Kocoń, Jana Thompson, Jared Kaplan, Jarema Radom, Jascha Sohl-Dickstein, Jason Phang, Jason Wei, Jason Yosinski, Jekaterina Novikova, Jelle Bosscher, Jennifer Marsh, Jeremy Kim, Jeroen Taal, Jesse Engel, Jesujoba Alabi, Jiacheng Xu, Jiaming Song, Jillian Tang, Joan Waweru, John Burden, John Miller, John U. Balis, Jonathan Berant, Jörg Frohberg, Jos Rozen, Jose Hernandez-Orallo, Joseph Boudeman, Joseph Jones, Joshua B. Tenenbaum, Joshua S. Rule, Joyce Chua, Kamil Kanclerz, Karen Livescu, Karl Krauth, Karthik Gopalakrishnan, Katerina Ignatyeva, Katja Markert, Kaustubh D. Dhole, Kevin Gimpel, Kevin Omondi, Kory Mathewson, Kristen Chiafullo, Ksenia Shkaruta, Kumar Shridhar, Kyle McDonell, Kyle Richardson, Laria Reynolds, Leo Gao, Li Zhang, Liam Dugan, Lianhui Qin, Lidia Contreras-Ochando, Louis-Philippe Morency, Luca Moschella, Lucas Lam, Lucy Noble, Ludwig Schmidt, Luheng He, Luis Oliveros Colón, Luke Metz, Lütfi Kerem Şenel, Maarten Bosma, Maarten Sap, Maartje ter Hoeve, Maheen Farooqi, Manaal Faruqui, Mantas Mazeika, Marco Baturan, Marco Marelli, Marco Maru, Maria Jose Ramírez Quintana, Marie Tolkiehn, Mario Giulianelli, Martha Lewis, Martin Potthast, Matthew L. Leavitt, Matthias Hagen, Mátyás Schubert, Medina Orduna Baitemirova, Melody Arnaud, Melvin McElrath, Michael A. Yee, Michael Cohen, Michael Gu, Michael Ivanitskiy, Michael Starritt, Michael Strube, Michał Swędrowski, Michele Bevilacqua, Michihiro Yasunaga, Mihir Kale, Mike Cain, Mimee Xu, Mirac Suzgun, Mo Tiwari, Mohit Bansal, Moin Aminnaseri, Mor Geva, Mozhdeh Gheini, Mukund Varma T, Nanyun Peng, Nathan Chi, Nayeon Lee, Neta Gur-Ari Krakover, Nicholas Cameron, Nicholas Roberts, Nick Doiron, Nikita Nangia, Niklas Deckers, Niklas Muennighoff, Nitish Shirish Keskar, Niveditha S. Iyer, Noah Constant, Noah Fiedel, Nuan Wen, Oliver Zhang, Omar Agha, Omar Elbaghdadi, Omer Levy, Owain Evans, Pablo Antonio Moreno Casares, Parth Doshi, Pascale Fung, Paul Pu Liang, Paul Vicol, Pegah Alipoormolabashi, Peiyuan Liao, Percy Liang, Peter Chang, Peter Eckersley, Phu Mon Htut, Pinyu Hwang, Piotr Miłkowski, Piyush Patil, Pouya Pezeshkpour, Priti Oli, Qiaozhu Mei, Qing Lyu, Qinlang Chen, Rabin Banjade, Rachel Etta Rudolph, Raefer Gabriel, Rahel Habacker, Ramón Risco Delgado, Raphaël Millière, Rhythm Garg, Richard Barnes, Rif A. Saurous, Riku Arakawa, Robbe Raymaekers, Robert Frank, Rohan Sikand, Roman Novak, Roman Sitelew, Ronan LeBras, Rosanne Liu, Rowan Jacobs, Rui Zhang, Ruslan Salakhutdinov, Ryan Chi, Ryan Lee, Ryan Stovall, Ryan Teehan, Rylan Yang, Sahib Singh, Saif M. Mohammad, Sajant Anand, Sam Dillavou, Sam Shleifer, Sam Wiseman, Samuel Gruetter, Samuel R. Bowman, Samuel S. Schoenholz, Sanghyun Han, Sanjeev Kwatra, Sarah A. Rous, Sarik Ghazarian, Sayan Ghosh, Sean Casey, Sebastian Bischoff, Sebastian Gehrmann, Sebastian Schuster, Sepideh Sadeghi, Shadi Hamdan, Sharon Zhou, Shashank Srivastava, Sherry Shi, Shikhar Singh, Shima Asaadi, Shixiang Shane Gu, Shubh Pachchigar, Shubham Toshniwal, Shyam Upadhyay, Shyamolima, Debnath, Siamak Shakeri, Simon Thormeyer, Simone Melzi, Siva Reddy, Sneha Priscilla Makini, Soo-Hwan Lee, Spencer Torene, Sriharsha Hatwar, Stanislas Dehaene, Stefan Divic, Stefano Ermon, Stella Biderman, Stephanie Lin, Stephen Prasad, Steven T. Piantadosi, Stuart M. Shieber, Summer Misherghi, Svetlana Kiritchenko, Swaroop Mishra, Tal Linzen, Tal Schuster, Tao Li, Tao Yu, Tariq Ali, Tatsu Hashimoto, Te-Lin Wu, Théo Desbordes, Theodore Rothschild, Thomas Phan, Tianle Wang, Tiberius Nkinyili, Timo Schick, Timofei Kornev, Timothy Telleen-Lawton, Titus Tunduny, Tobias Gerstenberg, Trenton Chang, Trishala Neeraj, Tushar Khot, Tyler Shultz, Uri Shaham, Vedant Misra, Vera Demberg, Victoria Nyamai, Vikas Raunak, Vinay Ramasesh, Vinay Uday Prabhu, Vishakh Padmakumar, Vivek Srikumar, William Fedus, William Saunders, William Zhang, Wout Vossen, Xiang Ren, Xiaoyu Tong, Xinran Zhao, Xinyi Wu, Xudong Shen, Yadollah Yaghoobzadeh, Yair Lakretz, Yangqiu Song, Yasaman Bahri, Yejin Choi, Yichi Yang, Yiding Hao, Yifu Chen, Yonatan Belinkov, Yu Hou, Yufang Hou, Yuntao Bai, Zachary Seid, Zhuoye Zhao, Zijian Wang, Zijie J. Wang, Zirui Wang, Ziyi Wu
+Key: DIP2RWXZ
+  1. Comment: 27 pages, 17 figures + references and appendices, repo: https://github.com/google/BIG-bench
+
+BOLT: Bootstrap Long Chain-of-Thought in Language Models without Distillation — Bo Pang, Hanze Dong, Jiacheng Xu, Silvio Savarese, Yingbo Zhou, Caiming Xiong
+Key: W8MBCPYN
+  1. Comment: 36 pages
+
+BRIGHT: A Realistic and Challenging Benchmark for Reasoning-Intensive Retrieval — Hongjin Su, Howard Yen, Mengzhou Xia, Weijia Shi, Niklas Muennighoff, Han-yu Wang, Haisu Liu, Quan Shi, Zachary S. Siegel, Michael Tang, Ruoxi Sun, Jinsung Yoon, Sercan O. Arik, Danqi Chen, Tao Yu
+Key: UBR2CR3Y
+  1. Comment: 50 pages
+
+Building Dynamic Knowledge Graphs from Text using Machine Reading Comprehension — Rajarshi Das, Tsendsuren Munkhdalai, Xingdi Yuan, Adam Trischler, Andrew McCallum
+Key: FNM8TDK5
+  1. Comment: ICLR 2019 submission
+
+Building Machines That Learn and Think Like People — Brenden M. Lake, Tomer D. Ullman, Joshua B. Tenenbaum, Samuel J. Gershman
+Key: UPJQXDJQ
+  1. Comment: In press at Behavioral and Brain Sciences. Open call for commentary proposals (until Nov. 22, 2016). https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/information/calls-for-commentary/open-calls-for-commentary
+
+Can LLM-Generated Misinformation Be Detected? — Canyu Chen, Kai Shu
+Key: PJDQV59D
+  1. Comment: Accepted to Proceedings of ICLR 2024. 9 pages for main paper, 38 pages including appendix. The code, results, dataset for this paper and more resources on "LLMs Meet Misinformation" have been released on the project website: https://llm-misinformation.github.io/
+
+Can LLMs Express Their Uncertainty? An Empirical Evaluation of Confidence Elicitation in LLMs — Miao Xiong, Zhiyuan Hu, Xinyang Lu, Yifei Li, Jie Fu, Junxian He, Bryan Hooi
+Key: PJILIIEG
+  1. Comment: 11 Pages
+
+Can Long-Context Language Models Subsume Retrieval, RAG, SQL, and More? — Jinhyuk Lee, Anthony Chen, Zhuyun Dai, Dheeru Dua, Devendra Singh Sachan, Michael Boratko, Yi Luan, Sébastien M. R. Arnold, Vincent Perot, Siddharth Dalmia, Hexiang Hu, Xudong Lin, Panupong Pasupat, Aida Amini, Jeremy R. Cole, Sebastian Riedel, Iftekhar Naim, Ming-Wei Chang, Kelvin Guu
+Key: US724A45
+  1. Comment: 29 pages. Dataset available at https://github.com/google-deepmind/loft
+
+Can Small and Synthetic Benchmarks Drive Modeling Innovation? A Retrospective Study of Question Answering Modeling Approaches — Nelson F. Liu, Tony Lee, Robin Jia, Percy Liang
+Key: LK79VNZZ
+  1. Comment: 40 pages, 13 figures; preprint
+
+Can You Follow Me? Testing Situational Understanding in ChatGPT — Chenghao Yang, Allyson Ettinger
+Key: EN3ZAGTX
+  1. Comment: EMNLP 2023 Main Paper (Camera Ready)
+
+Causal Inference in Natural Language Processing: Estimation, Prediction, Interpretation and Beyond — Amir Feder, Katherine A. Keith, Emaad Manzoor, Reid Pryzant, Dhanya Sridhar, Zach Wood-Doughty, Jacob Eisenstein, Justin Grimmer, Roi Reichart, Margaret E. Roberts, Brandon M. Stewart, Victor Veitch, Diyi Yang
+Key: 8DWYDKTY
+  1. Comment: Accepted to Transactions of the Association for Computational Linguistics (TACL)
+
+Chain-of-Note: Enhancing Robustness in Retrieval-Augmented Language Models — Wenhao Yu, Hongming Zhang, Xiaoman Pan, Kaixin Ma, Hongwei Wang, Dong Yu
+Key: UWE5QG5T
+  1. Comment: Preprint
+
+Co-training Improves Prompt-based Learning for Large Language Models — Hunter Lang, Monica Agrawal, Yoon Kim, David Sontag
+Key: FWY3IXWU
+  1. Comment: 17 pages, 8 figures
+
+Cognitive Architectures for Language Agents — Theodore Sumers, Shunyu Yao, Karthik Narasimhan, Thomas L. Griffiths
+Key: XQYP4KKU
+  1. Comment: 16 pages of main content, 10 pages of references, 5 figures. Equal contribution among the first two authors, order decided by coin flip. A CoALA-based repo of recent work on language agents: https://github.com/ysymyth/awesome-language-agents
+
+CoLAKE: Contextualized Language and Knowledge Embedding — Tianxiang Sun, Yunfan Shao, Xipeng Qiu, Qipeng Guo, Yaru Hu, Xuanjing Huang, Zheng Zhang
+Key: L9ARHXKK
+  1. Comment: Accepted by COLING 2020
+
+Combating Misinformation in the Age of LLMs: Opportunities and Challenges — Canyu Chen, Kai Shu
+Key: UNKP8G87
+  1. Comment: 9 pages for the main paper, 35 pages including 656 references, more resources on "LLMs Meet Misinformation" are on the website: https://llm-misinformation.github.io/
+
+COMET: Commonsense Transformers for Automatic Knowledge Graph Construction — Antoine Bosselut, Hannah Rashkin, Maarten Sap, Chaitanya Malaviya, Asli Celikyilmaz, Yejin Choi
+Key: NQ968HP4
+  1. Comment: Accepted to ACL 2019
+
+CommonsenseQA: A Question Answering Challenge Targeting Commonsense Knowledge — Alon Talmor, Jonathan Herzig, Nicholas Lourie, Jonathan Berant
+Key: WY84LU4I
+  1. Comment: accepted as a long paper at NAACL 2019
+
+Competition-Level Code Generation with AlphaCode — Yujia Li, David Choi, Junyoung Chung, Nate Kushman, Julian Schrittwieser, Rémi Leblond, Tom Eccles, James Keeling, Felix Gimeno, Agustin Dal Lago, Thomas Hubert, Peter Choy, Cyprien de Masson d'Autume, Igor Babuschkin, Xinyun Chen, Po-Sen Huang, Johannes Welbl, Sven Gowal, Alexey Cherepanov, James Molloy, Daniel J. Mankowitz, Esme Sutherland Robson, Pushmeet Kohli, Nando de Freitas, Koray Kavukcuoglu, Oriol Vinyals
+Key: TMJGJMCQ
+  1. Comment: 74 pages
+
+Competition-Level Problems are Effective LLM Evaluators — Yiming Huang, Zhenghao Lin, Xiao Liu, Yeyun Gong, Shuai Lu, Fangyu Lei, Yaobo Liang, Yelong Shen, Chen Lin, Nan Duan, Weizhu Chen
+Key: DDMY8SQ3
+  1. Comment: In progress
+
+Computational Interpretations of the Gricean Maxims in the Generation of Referring Expressions — Robert Dale, Ehud Reiter
+Key: AIY8C98H
+  1. Comment: 29 pages, compressed PS file
+
+Computational Language Acquisition with Theory of Mind — Andy Liu, Hao Zhu, Emmy Liu, Yonatan Bisk, Graham Neubig
+Key: QX7CLYH9
+  1. Comment: 9 pages, 3 figures. To be published in the 11th International Conference on Learning Representations, ICLR 2023, Conference Track Proceedings
+
+Contrastive Behavioral Similarity Embeddings for Generalization in Reinforcement Learning — Rishabh Agarwal, Marlos C. Machado, Pablo Samuel Castro, Marc G. Bellemare
+Key: XBWB7CVK
+  1. Comment: ICLR 2021 (Spotlight). Website: https://agarwl.github.io/pse
+
+Conversational Information Seeking — Hamed Zamani, Johanne R. Trippas, Jeff Dalton, Filip Radlinski
+Key: Y4UXUT76
+  1. Comment: Draft Version 1.2
+
+Convolutional 2D Knowledge Graph Embeddings — Tim Dettmers, Pasquale Minervini, Pontus Stenetorp, Sebastian Riedel
+Key: XWE78E8I
+  1. Comment: Extended AAAI2018 paper
+
+Core Challenges in Embodied Vision-Language Planning — Jonathan Francis, Nariaki Kitamura, Felix Labelle, Xiaopeng Lu, Ingrid Navarro, Jean Oh
+Key: RKDYE4EP
+  1. Comment: Journal of Artificial Intelligence Research 74 (2022) 459-515
+
+Cross-Task Generalization via Natural Language Crowdsourcing Instructions — Swaroop Mishra, Daniel Khashabi, Chitta Baral, Hannaneh Hajishirzi
+Key: 82J8VUB3
+  1. Comment: ACL 2022
+
+CrossBeam: Learning to Search in Bottom-Up Program Synthesis — Kensen Shi, Hanjun Dai, Kevin Ellis, Charles Sutton
+Key: UB8WK9LX
+  1. Comment: Published at ICLR 2022
+
+Curiosity-driven Exploration by Self-supervised Prediction — Deepak Pathak, Pulkit Agrawal, Alexei A. Efros, Trevor Darrell
+Key: MUZWQGQW
+  1. Comment: In ICML 2017. Website at https://pathak22.github.io/noreward-rl/
+
+Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents — Jenny Zhang, Shengran Hu, Cong Lu, Robert Lange, Jeff Clune
+Key: F76M7YEE
+  1. Comment: Code at https://github.com/jennyzzt/dgm
+
+DataComp-LM: In search of the next generation of training sets for language models — Jeffrey Li, Alex Fang, Georgios Smyrnis, Maor Ivgi, Matt Jordan, Samir Gadre, Hritik Bansal, Etash Guha, Sedrick Keh, Kushal Arora, Saurabh Garg, Rui Xin, Niklas Muennighoff, Reinhard Heckel, Jean Mercat, Mayee Chen, Suchin Gururangan, Mitchell Wortsman, Alon Albalak, Yonatan Bitton, Marianna Nezhurina, Amro Abbas, Cheng-Yu Hsieh, Dhruba Ghosh, Josh Gardner, Maciej Kilian, Hanlin Zhang, Rulin Shao, Sarah Pratt, Sunny Sanyal, Gabriel Ilharco, Giannis Daras, Kalyani Marathe, Aaron Gokaslan, Jieyu Zhang, Khyathi Chandu, Thao Nguyen, Igor Vasiljevic, Sham Kakade, Shuran Song, Sujay Sanghavi, Fartash Faghri, Sewoong Oh, Luke Zettlemoyer, Kyle Lo, Alaaeldin El-Nouby, Hadi Pouransari, Alexander Toshev, Stephanie Wang, Dirk Groeneveld, Luca Soldaini, Pang Wei Koh, Jenia Jitsev, Thomas Kollar, Alexandros G. Dimakis, Yair Carmon, Achal Dave, Ludwig Schmidt, Vaishaal Shankar
+Key: FKDJI2M3
+  1. Comment: Project page: https://www.datacomp.ai/dclm/
+
+Debate Helps Supervise Unreliable Experts — Julian Michael, Salsabila Mahdi, David Rein, Jackson Petty, Julien Dirani, Vishakh Padmakumar, Samuel R. Bowman
+Key: PCUM6NS2
+  1. Comment: 84 pages, 13 footnotes, 5 figures, 4 tables, 28 debate transcripts; data and code at https://github.com/julianmichael/debate/tree/2023-nyu-experiments
+
+Decomposition Enhances Reasoning via Self-Evaluation Guided Decoding — Yuxi Xie, Kenji Kawaguchi, Yiran Zhao, Xu Zhao, Min-Yen Kan, Junxian He, Qizhe Xie
+Key: NFL9Q76B
+  1. Comment: Our code is publicly available at https://github.com/YuxiXie/SelfEval-Guided-Decoding
+
+Deep Bidirectional Language-Knowledge Graph Pretraining — Michihiro Yasunaga, Antoine Bosselut, Hongyu Ren, Xikun Zhang, Christopher D. Manning, Percy Liang, Jure Leskovec
+Key: VEQKYID7
+  1. Comment: Published at NeurIPS 2022. Code, data, and trained models are available at https://github.com/michiyasunaga/dragon
+
+Deep Q-learning from Demonstrations — Todd Hester, Matej Vecerik, Olivier Pietquin, Marc Lanctot, Tom Schaul, Bilal Piot, Dan Horgan, John Quan, Andrew Sendonaris, Gabriel Dulac-Arnold, Ian Osband, John Agapiou, Joel Z. Leibo, Audrunas Gruslys
+Key: IWUNK239
+  1. Comment: Published at AAAI 2018. Previously on arxiv as "Learning from Demonstrations for Real World Reinforcement Learning"
+
+Deep Reinforcement Learning with a Natural Language Action Space — Ji He, Jianshu Chen, Xiaodong He, Jianfeng Gao, Lihong Li, Li Deng, Mari Ostendorf
+Key: 2PFUJA4F
+  1. Comment: accepted by ACL 2016
+
+DeepProbLog: Neural Probabilistic Logic Programming — Robin Manhaeve, Sebastijan Dumančić, Angelika Kimmig, Thomas Demeester, Luc De Raedt
+Key: WGS4GMBQ
+  1. Comment: Accepted for spotlight at NeurIPS 2018
+
+Defending Against Neural Fake News — Rowan Zellers, Ari Holtzman, Hannah Rashkin, Yonatan Bisk, Ali Farhadi, Franziska Roesner, Yejin Choi
+Key: STGR7DZR
+  1. Comment: NeurIPS 2019 camera ready version. Project page/code/demo at https://rowanzellers.com/grover
+
+DeLighT: Very Deep and Light-weight Transformer — Sachin Mehta, Marjan Ghazvininejad, Srinivasan Iyer, Luke Zettlemoyer, Hannaneh Hajishirzi
+Key: HIAAYS8Q
+  1. Comment: 16 pages including references and appendix
+
+Demystifying Long Chain-of-Thought Reasoning in LLMs — Edward Yeo, Yuxuan Tong, Morry Niu, Graham Neubig, Xiang Yue
+Key: TX9GNQ78
+  1. Comment: Preprint, under review
+
+Devil's Advocate: Anticipatory Reflection for LLM Agents — Haoyu Wang, Tao Li, Zhiwei Deng, Dan Roth, Yang Li
+Key: 6YUE4DZE
+  1. Comment: 16 pages, 6 figures
+
+Dialog Policy Learning for Joint Clarification and Active Learning Queries — Aishwarya Padmakumar, Raymond J. Mooney
+Key: 2ZTK9Z6G
+  1. Comment: AAAI 2020 Camera Ready
+
+diff History for Neural Language Agents — Ulyana Piterbarg, Lerrel Pinto, Rob Fergus
+Key: KQGYK8HH
+  1. Comment: ICML 2024 version
+
+Dissociating language and thought in large language models: a cognitive perspective — Kyle Mahowald, Anna A. Ivanova, Idan A. Blank, Nancy Kanwisher, Joshua B. Tenenbaum, Evelina Fedorenko
+Key: 2TK46LF2
+  1. Comment: The two lead authors contributed equally to this work
+
+Diversity is All You Need: Learning Skills without a Reward Function — Benjamin Eysenbach, Abhishek Gupta, Julian Ibarz, Sergey Levine
+Key: T9NJS9VD
+  1. Comment: Videos and code for our experiments are available at: https://sites.google.com/view/diayn
+
+Diversity, Density, and Homogeneity: Quantitative Characteristic Metrics for Text Collections — Yi-An Lai, Xuan Zhu, Yi Zhang, Mona Diab
+Key: ISTERHFN
+  1. Comment: Accepted by LREC 2020
+
+Do LLM Agents Have Regret? A Case Study in Online Learning and Games — Chanwoo Park, Xiangyu Liu, Asuman Ozdaglar, Kaiqing Zhang
+Key: IBQ3JTH2
+  1. Comment: added references to related and concurrent work, and longer-horizon and stochastic bandit experiments
+
+Dungeons and Dragons as a Dialog Challenge for Artificial Intelligence — Chris Callison-Burch, Gaurav Singh Tomar, Lara J. Martin, Daphne Ippolito, Suma Bailis, David Reitter
+Key: A65UBUXK
+  1. Comment: Accepted at EMNLP 2022
+
+Dynabench: Rethinking Benchmarking in NLP — Douwe Kiela, Max Bartolo, Yixin Nie, Divyansh Kaushik, Atticus Geiger, Zhengxuan Wu, Bertie Vidgen, Grusha Prasad, Amanpreet Singh, Pratik Ringshia, Zhiyi Ma, Tristan Thrush, Sebastian Riedel, Zeerak Waseem, Pontus Stenetorp, Robin Jia, Mohit Bansal, Christopher Potts, Adina Williams
+Key: VTEFRUIT
+  1. Comment: NAACL 2021
+
+Efficiently Modeling Long Sequences with Structured State Spaces — Albert Gu, Karan Goel, Christopher Ré
+Key: ETZEN9BU
+  1. Comment: ICLR 2022 (Oral)
+
+ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators — Kevin Clark, Minh-Thang Luong, Quoc V. Le, Christopher D. Manning
+Key: 3M9EAP8V
+  1. Comment: ICLR 2020
+
+Eliciting Human Preferences with Language Models — Belinda Z. Li, Alex Tamkin, Noah Goodman, Jacob Andreas
+Key: UFTR2DC8
+  1. Comment: 26 pages, 15 figures
+
+Embedding Entities and Relations for Learning and Inference in Knowledge Bases — Bishan Yang, Wen-tau Yih, Xiaodong He, Jianfeng Gao, Li Deng
+Key: L2CW4B99
+  1. Comment: 12 pages, 4 figures
+
+Embers of Autoregression: Understanding Large Language Models Through the Problem They are Trained to Solve — R. Thomas McCoy, Shunyu Yao, Dan Friedman, Matthew Hardy, Thomas L. Griffiths
+Key: WXEKMUPF
+  1. Comment: 50 pages plus 11 page of references and 23 pages of appendices
+
+Emergence of Linguistic Communication from Referential Games with Symbolic and Pixel Input — Angeliki Lazaridou, Karl Moritz Hermann, Karl Tuyls, Stephen Clark
+Key: V22ZWARS
+  1. Comment: To appear at ICLR 2018
+
+Emergent Communication in a Multi-Modal, Multi-Step Referential Game — Katrina Evtimova, Andrew Drozdov, Douwe Kiela, Kyunghyun Cho
+Key: YTNY8P3L
+  1. Comment: Published as a conference paper at ICLR 2018. 12 pages
+
+Emerging Properties in Self-Supervised Vision Transformers — Mathilde Caron, Hugo Touvron, Ishan Misra, Hervé Jégou, Julien Mairal, Piotr Bojanowski, Armand Joulin
+Key: FFIJRM2C
+  1. Comment: 21 pages
+
+Enabling Language Models to Fill in the Blanks — Chris Donahue, Mina Lee, Percy Liang
+Key: AWY8HT25
+  1. Comment: To appear in the proceedings of ACL 2020
+
+Enabling Large Language Models to Generate Text with Citations — Tianyu Gao, Howard Yen, Jiatong Yu, Danqi Chen
+Key: JFKD9LTV
+  1. Comment: Accepted by EMNLP 2023. Code and data are available at https://github.com/princeton-nlp/ALCE
+
+Evaluating Machines by their Real-World Language Use — Rowan Zellers, Ari Holtzman, Elizabeth Clark, Lianhui Qin, Ali Farhadi, Yejin Choi
+Key: UVNNLWPP
+  1. Comment: Project page at https://rowanzellers.com/advice
+
+Evaluating Verifiability in Generative Search Engines — Nelson F. Liu, Tianyi Zhang, Percy Liang
+Key: 55VM46N8
+  1. Comment: 25 pages, 12 figures; to appear in Findings of EMNLP 2023
+
+Evaluation of Text Generation: A Survey — Asli Celikyilmaz, Elizabeth Clark, Jianfeng Gao
+Key: YJGAF5RG
+  1. Comment: 42 pages
+
+EVOLvE: Evaluating and Optimizing LLMs For Exploration — Allen Nie, Yi Su, Bo Chang, Jonathan N. Lee, Ed H. Chi, Quoc V. Le, Minmin Chen
+Key: PAYWXHYI
+  1. Comment: 28 pages
+
+ExpBERT: Representation Engineering with Natural Language Explanations — Shikhar Murty, Pang Wei Koh, Percy Liang
+Key: 9P2C58C4
+  1. Comment: ACL 2020
+
+Experience Grounds Language — Yonatan Bisk, Ari Holtzman, Jesse Thomason, Jacob Andreas, Yoshua Bengio, Joyce Chai, Mirella Lapata, Angeliki Lazaridou, Jonathan May, Aleksandr Nisnevich, Nicolas Pinto, Joseph Turian
+Key: H6WV5JTY
+  1. Comment: Empirical Methods in Natural Language Processing (EMNLP), 2020
+
+Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer — Colin Raffel, Noam Shazeer, Adam Roberts, Katherine Lee, Sharan Narang, Michael Matena, Yanqi Zhou, Wei Li, Peter J. Liu
+Key: BHCW9JKW
+  1. Comment: Final version as published in JMLR
+
+Extracting Automata from Recurrent Neural Networks Using Queries and Counterexamples — Gail Weiss, Yoav Goldberg, Eran Yahav
+Key: IH8C7U5U
+  1. Comment: Accepted in ICML 2018, (Feb 2020: added link to code, at https://github.com/tech-srl/lstar_extraction )
+
+FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation — Sewon Min, Kalpesh Krishna, Xinxi Lyu, Mike Lewis, Wen-tau Yih, Pang Wei Koh, Mohit Iyyer, Luke Zettlemoyer, Hannaneh Hajishirzi
+Key: CTI2FPZI
+  1. Comment: 25 pages; 7 figures. Published as a main conference paper at EMNLP 2023. Code available at https://github.com/shmsw25/FActScore
+
+Faith and Fate: Limits of Transformers on Compositionality — Nouha Dziri, Ximing Lu, Melanie Sclar, Xiang Lorraine Li, Liwei Jiang, Bill Yuchen Lin, Peter West, Chandra Bhagavatula, Ronan Le Bras, Jena D. Hwang, Soumya Sanyal, Sean Welleck, Xiang Ren, Allyson Ettinger, Zaid Harchaoui, Yejin Choi
+Key: ZGK3UP79
+  1. Comment: 10 pages + appendix (21 pages)
+
+Faithful Embeddings for Knowledge Base Queries — Haitian Sun, Andrew O. Arnold, Tania Bedrax-Weiss, Fernando Pereira, William W. Cohen
+Key: GDWX3W6U
+  1. Comment: Published at 34th Conference on Neural Information Processing Systems (NeurIPS 2020), Vancouver, Canada
+
+Fake News Detectors are Biased against Texts Generated by Large Language Models — Jinyan Su, Terry Yue Zhuo, Jonibek Mansurov, Di Wang, Preslav Nakov
+Key: A852CRDU
+  1. Comment: The first two authors contributed equally
+
+FewRel: A Large-Scale Supervised Few-Shot Relation Classification Dataset with State-of-the-Art Evaluation — Xu Han, Hao Zhu, Pengfei Yu, Ziyun Wang, Yuan Yao, Zhiyuan Liu, Maosong Sun
+Key: UL5BJDET
+  1. Comment: EMNLP 2018. The first four authors contribute equally. The order is determined by dice rolling. Visit our website http://zhuhao.me/fewrel
+
+Fine-Tuning can Distort Pretrained Features and Underperform Out-of-Distribution — Ananya Kumar, Aditi Raghunathan, Robbie Jones, Tengyu Ma, Percy Liang
+Key: IR8WQA9C
+  1. Comment: ICLR (Oral) 2022
+
+Finetuned Language Models Are Zero-Shot Learners — Jason Wei, Maarten Bosma, Vincent Y. Zhao, Kelvin Guu, Adams Wei Yu, Brian Lester, Nan Du, Andrew M. Dai, Quoc V. Le
+Key: 2YB9BQJD
+  1. Comment: Version 5. Find list of changes in Appendix F (page 35)
+
+Forecasting Future World Events with Neural Networks — Andy Zou, Tristan Xiao, Ryan Jia, Joe Kwon, Mantas Mazeika, Richard Li, Dawn Song, Jacob Steinhardt, Owain Evans, Dan Hendrycks
+Key: F7T2YT3R
+  1. Comment: NeurIPS 2022; our dataset is available at https://github.com/andyzoujm/autocast
+
+FreshLLMs: Refreshing Large Language Models with Search Engine Augmentation — Tu Vu, Mohit Iyyer, Xuezhi Wang, Noah Constant, Jerry Wei, Jason Wei, Chris Tar, Yun-Hsuan Sung, Denny Zhou, Quoc Le, Thang Luong
+Key: L9AHDMUA
+  1. Comment: Preprint, 22 pages, 7 figures, 5 tables
+
+From Trial-and-Error to Improvement: A Systematic Analysis of LLM Exploration Mechanisms in RLVR — Jia Deng, Jie Chen, Zhipeng Chen, Daixuan Cheng, Fei Bai, Beichen Zhang, Yinqian Min, Yanzipeng Gao, Wayne Xin Zhao, Ji-Rong Wen
+Key: FCSPBMLZ
+  1. Comment: 27pages,25figures. arXiv admin note: text overlap with arXiv:2508.02260
+
+Gated Graph Sequence Neural Networks — Yujia Li, Daniel Tarlow, Marc Brockschmidt, Richard Zemel
+Key: QMEU3IZA
+  1. Comment: Published as a conference paper in ICLR 2016. Fixed a typo
+
+Generating Fact Checking Explanations — Pepa Atanasova, Jakob Grue Simonsen, Christina Lioma, Isabelle Augenstein
+Key: IYN8TTP3
+  1. Comment: In Proceedings of the 2020 Annual Conference of the Association for Computational Linguistics (ACL 2020)
+
+Generation and Comprehension of Unambiguous Object Descriptions — Junhua Mao, Jonathan Huang, Alexander Toshev, Oana Camburu, Alan Yuille, Kevin Murphy
+Key: GHBMZSBV
+  1. Comment: We have released the Google Refexp dataset together with a toolbox for visualization and evaluation, see https://github.com/mjhucla/Google_Refexp_toolbox. Camera ready version for CVPR 2016
+
+Generative Models as a Complex Systems Science: How can we make sense of large language model behavior? — Ari Holtzman, Peter West, Luke Zettlemoyer
+Key: 2IUXDJRQ
+  1. Comment: 15 pages, 7 figures
+
+GPT-4 Technical Report — OpenAI
+Key: TXI9KXYA
+  1. Comment: 100 pages
+
+Graph Attention Networks — Petar Veličković, Guillem Cucurull, Arantxa Casanova, Adriana Romero, Pietro Liò, Yoshua Bengio
+Key: UTERGDE9
+  1. Comment: To appear at ICLR 2018. 12 pages, 2 figures
+
+GreaseLM: Graph REASoning Enhanced Language Models for Question Answering — Xikun Zhang, Antoine Bosselut, Michihiro Yasunaga, Hongyu Ren, Percy Liang, Christopher D. Manning, Jure Leskovec
+Key: SXJSK4HB
+  1. Comment: Published at ICLR 2022. All code, data, and pretrained models are available at https://github.com/snap-stanford/GreaseLM
+
+Grounded Adaptation for Zero-shot Executable Semantic Parsing — Victor Zhong, Mike Lewis, Sida I. Wang, Luke Zettlemoyer
+Key: TQRNG54M
+  1. Comment: EMNLP 2020 long paper. 14 pages, 5 figures
+
+Grounding 'Grounding' in NLP — Khyathi Raghavi Chandu, Yonatan Bisk, Alan W. Black
+Key: VLARJKLC
+  1. Comment: 24 pages
+
+GuessWhat?! Visual object discovery through multi-modal dialogue — Harm de Vries, Florian Strub, Sarath Chandar, Olivier Pietquin, Hugo Larochelle, Aaron Courville
+Key: 5C97BGZW
+  1. Comment: 23 pages; CVPR 2017 submission; see https://guesswhat.ai
+
+Heterogeneous Graph Attention Network — Xiao Wang, Houye Ji, Chuan Shi, Bai Wang, Peng Cui, P. Yu, Yanfang Ye
+Key: NSYKQG53
+  1. Comment: 10 pages
+
+Heterogeneous Graph Transformer — Ziniu Hu, Yuxiao Dong, Kuansan Wang, Yizhou Sun
+Key: 4EIMSFFY
+  1. Comment: Published on WWW 2020
+
+HittER: Hierarchical Transformers for Knowledge Graph Embeddings — Sanxing Chen, Xiaodong Liu, Jianfeng Gao, Jian Jiao, Ruofei Zhang, Yangfeng Ji
+Key: R669GLNT
+  1. Comment: EMNLP 2021
+
+How Can We Accelerate Progress Towards Human-like Linguistic Generalization? — Tal Linzen
+Key: PUEZRI88
+  1. Comment: ACL 2020
+
+How Can We Know What Language Models Know? — Zhengbao Jiang, Frank F. Xu, Jun Araki, Graham Neubig
+Key: 92H3NUTD
+  1. Comment: TACL 2020
+
+How Robust Are Graph Neural Networks to Structural Noise? — James Fox, Sivasankaran Rajamanickam
+Key: KPCXPMYQ
+  1. Comment: Accepted workshop paper at Deep Learning on Graphs: Methodologies and Applications (DLGMA'20)
+
+How to represent part-whole hierarchies in a neural network — Geoffrey Hinton
+Key: 7EJK7TW9
+  1. Comment: 43 pages, 5 figures
+
+How to talk so AI will learn: Instructions, descriptions, and autonomy — Theodore R. Sumers, Robert D. Hawkins, Mark K. Ho, Thomas L. Griffiths, Dylan Hadfield-Menell
+Key: QZM8JKSE
+  1. Comment: 10 pages, 5 figures. Published as a conference paper at NeurIPS 2022
+
+If beam search is the answer, what was the question? — Clara Meister, Tim Vieira, Ryan Cotterell
+Key: KQUJI3PA
+  1. Comment: EMNLP 2020
+
+Imitation-Projected Programmatic Reinforcement Learning — Abhinav Verma, Hoang M. Le, Yisong Yue, Swarat Chaudhuri
+Key: MLB9NJLA
+  1. Comment: Published in Advances in Neural Information Processing Systems (NeurIPS) 2019
+
+Implicit Representations of Meaning in Neural Language Models — Belinda Z. Li, Maxwell Nye, Jacob Andreas
+Key: GR37REE4
+  1. Comment: 15 pages, 6 figures; accepted to ACL 2021
+
+In-Context Impersonation Reveals Large Language Models' Strengths and Biases — Leonard Salewski, Stephan Alaniz, Isabel Rio-Torto, Eric Schulz, Zeynep Akata
+Key: 829EBZIT
+  1. Comment: Published in NeurIPS 2023 (Spotlight)
+
+In-Context Learning Creates Task Vectors — Roee Hendel, Mor Geva, Amir Globerson
+Key: 7HS8V5CT
+  1. Comment: Accepted at Findings of EMNLP 2023
+
+Incomplete Utterance Rewriting as Semantic Segmentation — Qian Liu, Bei Chen, Jian-Guang Lou, Bin Zhou, Dongmei Zhang
+Key: 6WPWL93Y
+  1. Comment: To appear in EMNLP 2020 (Long Paper)
+
+Interactive Classification by Asking Informative Questions — Lili Yu, Howard Chen, Sida Wang, Tao Lei, Yoav Artzi
+Key: Y8UGMSB5
+  1. Comment: Accepted at ACL 2020
+
+Interactive Machine Comprehension with Dynamic Knowledge Graphs — Xingdi Yuan
+Key: BAX857R3
+  1. Comment: Accepted at EMNLP 2021
+
+Intermediate-Task Transfer Learning with Pretrained Models for Natural Language Understanding: When and Why Does It Work? — Yada Pruksachatkun, Jason Phang, Haokun Liu, Phu Mon Htut, Xiaoyi Zhang, Richard Yuanzhe Pang, Clara Vania, Katharina Kann, Samuel R. Bowman
+Key: T4KZUHX5
+  1. Comment: ACL 2020
+
+Is Power-Seeking AI an Existential Risk? — Joseph Carlsmith
+Key: 4MHT8MUB
+  1. Comment: 57 pages, 1 figure
+
+Is Reinforcement Learning (Not) for Natural Language Processing?: Benchmarks, Baselines, and Building Blocks for Natural Language Policy Optimization — Rajkumar Ramamurthy, Prithviraj Ammanabrolu, Kianté Brantley, Jack Hessel, Rafet Sifa, Christian Bauckhage, Hannaneh Hajishirzi, Yejin Choi
+Key: G34DIBAS
+  1. Comment: Preprint. Under review. Code found at https://github.com/allenai/rl4lms and Project website at https://rl4lms.apps.allenai.org/
+
+Just Ask for Calibration: Strategies for Eliciting Calibrated Confidence Scores from Language Models Fine-Tuned with Human Feedback — Katherine Tian, Eric Mitchell, Allan Zhou, Archit Sharma, Rafael Rafailov, Huaxiu Yao, Chelsea Finn, Christopher D. Manning
+Key: CCNJ7DB2
+  1. Comment: EMNLP 2023 Camera Ready
+
+K-BERT: Enabling Language Representation with Knowledge Graph — Weijie Liu, Peng Zhou, Zhe Zhao, Zhiruo Wang, Qi Ju, Haotang Deng, Ping Wang
+Key: 8XJJYSDL
+  1. Comment: 8 pages, 20190917
+
+KEPLER: A Unified Model for Knowledge Embedding and Pre-trained Language Representation — Xiaozhi Wang, Tianyu Gao, Zhaocheng Zhu, Zhengyan Zhang, Zhiyuan Liu, Juanzi Li, Jian Tang
+Key: V95YNKEW
+  1. Comment: Accepted to TACL
+
+Know your audience: specializing grounded language models with listener subtraction — Aaditya K. Singh, David Ding, Andrew Saxe, Felix Hill, Andrew K. Lampinen
+Key: WLCX67T2
+  1. Comment: 28 pages, 9 figures
+
+KORGym: A Dynamic Game Platform for LLM Reasoning Evaluation — Jiajun Shi, Jian Yang, Jiaheng Liu, Xingyuan Bu, Jiangjie Chen, Junting Zhou, Kaijing Ma, Zhoufutu Wen, Bingli Wang, Yancheng He, Liang Song, Hualei Zhu, Shilong Li, Xingjian Wang, Wei Zhang, Ruibin Yuan, Yifan Yao, Wenjun Yang, Yunli Wang, Siyuan Fang, Siyu Yuan, Qianyu He, Xiangru Tang, Yingshui Tan, Wangchunshu Zhou, Zhaoxiang Zhang, Zhoujun Li, Wenhao Huang, Ge Zhang
+Key: Y4WXVXTB
+  1. Comment: 22 pages
+
+Language (Re)modelling: Towards Embodied Language Understanding — Ronen Tamari, Chen Shani, Tom Hope, Miriam R. L. Petruck, Omri Abend, Dafna Shahaf
+Key: PEGK8AIG
+  1. Comment: Accepted to ACL2020 Theme Track
+
+Language Modeling with Latent Situations — Belinda Z. Li, Maxwell Nye, Jacob Andreas
+Key: GVVM8VW9
+  1. Comment: 13 pages, 3 figures, 7 tables
+
+Language Models (Mostly) Know What They Know — Saurav Kadavath, Tom Conerly, Amanda Askell, Tom Henighan, Dawn Drain, Ethan Perez, Nicholas Schiefer, Zac Hatfield-Dodds, Nova DasSarma, Eli Tran-Johnson, Scott Johnston, Sheer El-Showk, Andy Jones, Nelson Elhage, Tristan Hume, Anna Chen, Yuntao Bai, Sam Bowman, Stanislav Fort, Deep Ganguli, Danny Hernandez, Josh Jacobson, Jackson Kernion, Shauna Kravec, Liane Lovitt, Kamal Ndousse, Catherine Olsson, Sam Ringer, Dario Amodei, Tom Brown, Jack Clark, Nicholas Joseph, Ben Mann, Sam McCandlish, Chris Olah, Jared Kaplan
+Key: UBY7Y23N
+  1. Comment: 23+17 pages; refs added, typos fixed
+
+Language Models are Few-Shot Learners — Tom B. Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared Kaplan, Prafulla Dhariwal, Arvind Neelakantan, Pranav Shyam, Girish Sastry, Amanda Askell, Sandhini Agarwal, Ariel Herbert-Voss, Gretchen Krueger, Tom Henighan, Rewon Child, Aditya Ramesh, Daniel M. Ziegler, Jeffrey Wu, Clemens Winter, Christopher Hesse, Mark Chen, Eric Sigler, Mateusz Litwin, Scott Gray, Benjamin Chess, Jack Clark, Christopher Berner, Sam McCandlish, Alec Radford, Ilya Sutskever, Dario Amodei
+Key: 2BKVA2E2
+  1. Comment: 40+32 pages
+
+Language Models as Knowledge Bases? — Fabio Petroni, Tim Rocktäschel, Patrick Lewis, Anton Bakhtin, Yuxiang Wu, Alexander H. Miller, Sebastian Riedel
+Key: H63EKRSC
+  1. Comment: accepted at EMNLP 2019
+
+Language Models as Zero-Shot Planners: Extracting Actionable Knowledge for Embodied Agents — Wenlong Huang, Pieter Abbeel, Deepak Pathak, Igor Mordatch
+Key: 8Y6G8EJI
+  1. Comment: Project website at https://huangwl18.github.io/language-planner
+
+Language Models Can Improve Event Prediction by Few-Shot Abductive Reasoning — Xiaoming Shi, Siqiao Xue, Kangrui Wang, Fan Zhou, James Y. Zhang, Jun Zhou, Chenhao Tan, Hongyuan Mei
+Key: L2MVXVXN
+  1. Comment: NeurIPS 2023 camera-ready
+
+Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting — Miles Turpin, Julian Michael, Ethan Perez, Samuel R. Bowman
+Key: 4IDAHCSW
+  1. Comment: NeurIPS 2023
+
+Large Language Model-Enhanced Multi-Armed Bandits — Jiahang Sun, Zhiyong Wang, Runhan Yang, Chenjun Xiao, John C. S. Lui, Zhongxiang Dai
+Key: DGAEBKEI
+  1. Comment: Preprint
+
+Latent Compositional Representations Improve Systematic Generalization in Grounded Question Answering — Ben Bogin, Sanjay Subramanian, Matt Gardner, Jonathan Berant
+Key: MVHA6DEI
+  1. Comment: Accepted for publication in Transactions of the Association for Computational Linguistics (TACL), 2020. Author's final version
+
+Learning Cooperative Visual Dialog Agents with Deep Reinforcement Learning — Abhishek Das, Satwik Kottur, José M. F. Moura, Stefan Lee, Dhruv Batra
+Key: QVSFKG8U
+  1. Comment: 11 pages, 4 figures, 2 tables, webpage: http://visualdialog.org/
+
+Learning Dense Representations of Phrases at Scale — Jinhyuk Lee, Mujeen Sung, Jaewoo Kang, Danqi Chen
+Key: GNVRNHVF
+  1. Comment: 14 pages
+
+Learning Differentiable Programs with Admissible Neural Heuristics — Ameesh Shah, Eric Zhan, Jennifer J. Sun, Abhinav Verma, Yisong Yue, Swarat Chaudhuri
+Key: IEUGB4CY
+  1. Comment: 9 pages, published in NeurIPS 2020
+
+Learning to Model the World with Language — Jessy Lin, Yuqing Du, Olivia Watkins, Danijar Hafner, Pieter Abbeel, Dan Klein, Anca Dragan
+Key: WBYYX5XL
+  1. Comment: Website: https://dynalang.github.io/
+
+Learning to summarize from human feedback — Nisan Stiennon, Long Ouyang, Jeff Wu, Daniel M. Ziegler, Ryan Lowe, Chelsea Voss, Alec Radford, Dario Amodei, Paul Christiano
+Key: U497HWBN
+  1. Comment: NeurIPS 2020
+
+Lessons from Archives: Strategies for Collecting Sociocultural Data in Machine Learning — Eun Seo Jo, Timnit Gebru
+Key: WX9YVRWA
+  1. Comment: To be published in Conference on Fairness, Accountability, and Transparency FAT* '20, January 27-30, 2020, Barcelona, Spain. ACM, New York, NY, USA, 11 pages
+
+LIMO: Less is More for Reasoning — Yixin Ye, Zhen Huang, Yang Xiao, Ethan Chern, Shijie Xia, Pengfei Liu
+Key: 52ZRYXE4
+  1. Comment: 17 pages
+
+LitSearch: A Retrieval Benchmark for Scientific Literature Search — Anirudh Ajith, Mengzhou Xia, Alexis Chevalier, Tanya Goyal, Danqi Chen, Tianyu Gao
+Key: IKIXQSAQ
+  1. Comment: Dataset and code available at https://github.com/princeton-nlp/LitSearch
+
+LiveCodeBench Pro: How Do Olympiad Medalists Judge LLMs in Competitive Programming? — Zihan Zheng, Zerui Cheng, Zeyu Shen, Shang Zhou, Kaiyuan Liu, Hansen He, Dongruixuan Li, Stanley Wei, Hangyi Hao, Jianzhu Yao, Peiyao Sheng, Zixuan Wang, Wenhao Chai, Aleksandra Korolova, Peter Henderson, Sanjeev Arora, Pramod Viswanath, Jingbo Shang, Saining Xie
+Key: EYUJYMM2
+  1. Comment: Project Page at https://livecodebenchpro.com/
+
+LLM economicus? Mapping the Behavioral Biases of LLMs via Utility Theory — Jillian Ross, Yoon Kim, Andrew W. Lo
+Key: K27IPWYD
+  1. Comment: Accepted to COLM 2024
+
+LLMs in the Imaginarium: Tool Learning through Simulated Trial and Error — Boshi Wang, Hao Fang, Jason Eisner, Benjamin Van Durme, Yu Su
+Key: XP5NWKGQ
+  1. Comment: Code and data available at https://github.com/microsoft/simulated-trial-and-error
+
+Locating and Editing Factual Associations in GPT — Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov
+Key: JQK2U84W
+  1. Comment: NeurIPS 2022. 35 pages, 30 figures. Code and data at https://rome.baulab.info/
+
+Long-Context Language Decision Transformers and Exponential Tilt for Interactive Text Environments — Nicolas Gontier, Pau Rodriguez, Issam Laradji, David Vazquez, Christopher Pal
+Key: CTDSZW6I
+  1. Comment: 12 pages, 5 figures, 3 tables
+
+LUKE: Deep Contextualized Entity Representations with Entity-aware Self-attention — Ikuya Yamada, Akari Asai, Hiroyuki Shindo, Hideaki Takeda, Yuji Matsumoto
+Key: 7W7ZL4HM
+  1. Comment: EMNLP 2020
+
+Machine Theory of Mind — Neil C. Rabinowitz, Frank Perbet, H. Francis Song, Chiyuan Zhang, S. M. Ali Eslami, Matthew Botvinick
+Key: MC5DZHE2
+  1. Comment: 21 pages, 15 figures
+
+MAGDi: Structured Distillation of Multi-Agent Interaction Graphs Improves Reasoning in Smaller Language Models — Justin Chih-Yao Chen, Swarnadeep Saha, Elias Stengel-Eskin, Mohit Bansal
+Key: MMR8E6NQ
+  1. Comment: 15 pages; First two authors contributed equally; GitHub: https://github.com/dinobby/MAGDi
+
+Making Transformers Solve Compositional Tasks — Santiago Ontañón, Joshua Ainslie, Vaclav Cvicek, Zachary Fisher
+Key: EM7JWSYN
+  1. Comment: Source code: https://github.com/google-research/google-research/tree/master/compositional_transformers
+
+Measuring Inductive Biases of In-Context Learning with Underspecified Demonstrations — Chenglei Si, Dan Friedman, Nitish Joshi, Shi Feng, Danqi Chen, He He
+Key: WZ7YRMAN
+  1. Comment: ACL 2023
+
+Measuring Progress on Scalable Oversight for Large Language Models — Samuel R. Bowman, Jeeyoon Hyun, Ethan Perez, Edwin Chen, Craig Pettit, Scott Heiner, Kamilė Lukošiūtė, Amanda Askell, Andy Jones, Anna Chen, Anna Goldie, Azalia Mirhoseini, Cameron McKinnon, Christopher Olah, Daniela Amodei, Dario Amodei, Dawn Drain, Dustin Li, Eli Tran-Johnson, Jackson Kernion, Jamie Kerr, Jared Mueller, Jeffrey Ladish, Joshua Landau, Kamal Ndousse, Liane Lovitt, Nelson Elhage, Nicholas Schiefer, Nicholas Joseph, Noemí Mercado, Nova DasSarma, Robin Larson, Sam McCandlish, Sandipan Kundu, Scott Johnston, Shauna Kravec, Sheer El Showk, Stanislav Fort, Timothy Telleen-Lawton, Tom Brown, Tom Henighan, Tristan Hume, Yuntao Bai, Zac Hatfield-Dodds, Ben Mann, Jared Kaplan
+Key: 4TEI5VYD
+  1. Comment: v2 fixes a few typos from v1
+
+Meta-Prompt Optimization for LLM-Based Sequential Decision Making — Mingze Kong, Zhiyong Wang, Yao Shu, Zhongxiang Dai
+Key: IC34WQ6R
+  1. Comment: Preprint
+
+Meta-Thompson Sampling — Branislav Kveton, Mikhail Konobeev, Manzil Zaheer, Chih-wei Hsu, Martin Mladenov, Craig Boutilier, Csaba Szepesvari
+Key: 7A3IGHBH
+  1. Comment: Proceedings of the 38th International Conference on Machine Learning
+
+Metadata Conditioning Accelerates Language Model Pre-training — Tianyu Gao, Alexander Wettig, Luxi He, Yihe Dong, Sadhika Malladi, Danqi Chen
+Key: JJHCKTIQ
+  1. Comment: Code available at https://github.com/princeton-pli/MeCo
+
+MINT: Evaluating LLMs in Multi-turn Interaction with Tools and Language Feedback — Xingyao Wang, Zihan Wang, Jiateng Liu, Yangyi Chen, Lifan Yuan, Hao Peng, Heng Ji
+Key: 8MABIGK8
+  1. Comment: Code is available on our project website: https://xingyaoww.github.io/mint-bench
+
+Mitigating Temporal Misalignment by Discarding Outdated Facts — Michael J. Q. Zhang, Eunsol Choi
+Key: N5EK697N
+  1. Comment: Accepted into EMNLP 2023
+
+Modular meta-learning — Ferran Alet, Tomás Lozano-Pérez, Leslie P. Kaelbling
+Key: TDKUQRB6
+  1. Comment: Presented at CoRL 2018
+
+Momentum Contrast for Unsupervised Visual Representation Learning — Kaiming He, Haoqi Fan, Yuxin Wu, Saining Xie, Ross Girshick
+Key: 3FTVEK3L
+  1. Comment: CVPR 2020 camera-ready. Code: https://github.com/facebookresearch/moco
+
+Multi-Stage Episodic Control for Strategic Exploration in Text Games — Jens Tuyls, Shunyu Yao, Sham Kakade, Karthik Narasimhan
+Key: RN5XATP6
+  1. Comment: ICLR 2022 (Spotlight) - https://sites.google.com/princeton.edu/xtx
+
+Multi-Task Deep Neural Networks for Natural Language Understanding — Xiaodong Liu, Pengcheng He, Weizhu Chen, Jianfeng Gao
+Key: XKZNJG2M
+  1. Comment: 10 pages, 2 figures and 5 tables; Accepted by ACL 2019
+
+Multitask Prompted Training Enables Zero-Shot Task Generalization — Victor Sanh, Albert Webson, Colin Raffel, Stephen H. Bach, Lintang Sutawika, Zaid Alyafeai, Antoine Chaffin, Arnaud Stiegler, Teven Le Scao, Arun Raja, Manan Dey, M. Saiful Bari, Canwen Xu, Urmish Thakker, Shanya Sharma Sharma, Eliza Szczechla, Taewoon Kim, Gunjan Chhablani, Nihal Nayak, Debajyoti Datta, Jonathan Chang, Mike Tian-Jian Jiang, Han Wang, Matteo Manica, Sheng Shen, Zheng Xin Yong, Harshit Pandey, Rachel Bawden, Thomas Wang, Trishala Neeraj, Jos Rozen, Abheesht Sharma, Andrea Santilli, Thibault Fevry, Jason Alan Fries, Ryan Teehan, Tali Bers, Stella Biderman, Leo Gao, Thomas Wolf, Alexander M. Rush
+Key: 8YFE3F3V
+  1. Comment: ICLR 2022 Spotlight (with extended discussion)
+
+Natural Language Generation as Planning under Uncertainty Using Reinforcement Learning — Verena Rieser, Oliver Lemon
+Key: JAFPWIVG
+  1. Comment: published EACL 2009
+
+Natural Selection Favors AIs over Humans — Dan Hendrycks
+Key: GW5ZFL79
+  1. Comment: An explainer video corresponding to the paper is available at https://www.youtube.com/watch?v=48h-ySTggE8
+
+Naturalizing a Programming Language via Interactive Learning — Sida I. Wang, Samuel Ginn, Percy Liang, Christoper D. Manning
+Key: 98DDDVZU
+  1. Comment: 10 pages, ACL2017
+
+Neural Bellman-Ford Networks: A General Graph Neural Network Framework for Link Prediction — Zhaocheng Zhu, Zuobai Zhang, Louis-Pascal Xhonneux, Jian Tang
+Key: H34MF8Z7
+  1. Comment: NeurIPS 2021
+
+Neural Databases — James Thorne, Majid Yazdani, Marzieh Saeidi, Fabrizio Silvestri, Sebastian Riedel, Alon Halevy
+Key: FDASISJX
+  1. Comment: Submitted to PVLDB vol 14
+
+Neural Logic Machines — Honghua Dong, Jiayuan Mao, Tian Lin, Chong Wang, Lihong Li, Denny Zhou
+Key: 54CH5E6X
+  1. Comment: ICLR 2019. Project page: https://sites.google.com/view/neural-logic-machines
+
+Neural Module Networks — Jacob Andreas, Marcus Rohrbach, Trevor Darrell, Dan Klein
+Key: A4SXUYJI
+  1. Comment: Corrects an error in the evaluation of the NMN-only ablation experiment
+
+Neural Networks are Surprisingly Modular — Daniel Filan, Shlomi Hod, Cody Wild, Andrew Critch, Stuart Russell
+Key: 4NZ9MSVP
+  1. Comment: 23 pages, 13 figures
+
+Neural Theory-of-Mind? On the Limits of Social Intelligence in Large LMs — Maarten Sap, Ronan LeBras, Daniel Fried, Yejin Choi
+Key: UJGN6CLX
+  1. Comment: Originally published at EMNLP 2022, extended to include ChatGPT and GPT-4 models on March 30th 2023 (extension not peer reviewed)
+
+Normalized Attention Without Probability Cage — Oliver Richter, Roger Wattenhofer
+Key: AAWGPXR8
+  1. Comment: Preprint, work in progress. Feedback welcome
+
+Offline Meta-Reinforcement Learning with Online Self-Supervision — Vitchyr H. Pong, Ashvin Nair, Laura Smith, Catherine Huang, Sergey Levine
+Key: Q67Y8DTC
+  1. Comment: 8.5 pages, 6 figures, accepted to ICML 2022
+
+OGB-LSC: A Large-Scale Challenge for Machine Learning on Graphs — Weihua Hu, Matthias Fey, Hongyu Ren, Maho Nakata, Yuxiao Dong, Jure Leskovec
+Key: 996U8KEY
+  1. Comment: KDD Cup 2021: https://ogb.stanford.edu/kddcup2021/
+
+On the Ability and Limitations of Transformers to Recognize Formal Languages — Satwik Bhattamishra, Kabir Ahuja, Navin Goyal
+Key: BGD76YJ3
+  1. Comment: EMNLP 2020
+
+On the Generalization of SFT: A Reinforcement Learning Perspective with Reward Rectification — Yongliang Wu, Yizhou Zhou, Zhou Ziheng, Yingzhe Peng, Xinyu Ye, Xinting Hu, Wenbo Zhu, Lu Qi, Ming-Hsuan Yang, Xu Yang
+Key: KRSWPZAM
+  1. Comment: 14 pages, 3 figures
+
+On the Opportunities and Risks of Foundation Models — Rishi Bommasani, Drew A. Hudson, Ehsan Adeli, Russ Altman, Simran Arora, Sydney von Arx, Michael S. Bernstein, Jeannette Bohg, Antoine Bosselut, Emma Brunskill, Erik Brynjolfsson, Shyamal Buch, Dallas Card, Rodrigo Castellon, Niladri Chatterji, Annie Chen, Kathleen Creel, Jared Quincy Davis, Dora Demszky, Chris Donahue, Moussa Doumbouya, Esin Durmus, Stefano Ermon, John Etchemendy, Kawin Ethayarajh, Li Fei-Fei, Chelsea Finn, Trevor Gale, Lauren Gillespie, Karan Goel, Noah Goodman, Shelby Grossman, Neel Guha, Tatsunori Hashimoto, Peter Henderson, John Hewitt, Daniel E. Ho, Jenny Hong, Kyle Hsu, Jing Huang, Thomas Icard, Saahil Jain, Dan Jurafsky, Pratyusha Kalluri, Siddharth Karamcheti, Geoff Keeling, Fereshte Khani, Omar Khattab, Pang Wei Koh, Mark Krass, Ranjay Krishna, Rohith Kuditipudi, Ananya Kumar, Faisal Ladhak, Mina Lee, Tony Lee, Jure Leskovec, Isabelle Levent, Xiang Lisa Li, Xuechen Li, Tengyu Ma, Ali Malik, Christopher D. Manning, Suvir Mirchandani, Eric Mitchell, Zanele Munyikwa, Suraj Nair, Avanika Narayan, Deepak Narayanan, Ben Newman, Allen Nie, Juan Carlos Niebles, Hamed Nilforoshan, Julian Nyarko, Giray Ogut, Laurel Orr, Isabel Papadimitriou, Joon Sung Park, Chris Piech, Eva Portelance, Christopher Potts, Aditi Raghunathan, Rob Reich, Hongyu Ren, Frieda Rong, Yusuf Roohani, Camilo Ruiz, Jack Ryan, Christopher Ré, Dorsa Sadigh, Shiori Sagawa, Keshav Santhanam, Andy Shih, Krishnan Srinivasan, Alex Tamkin, Rohan Taori, Armin W. Thomas, Florian Tramèr, Rose E. Wang, William Wang, Bohan Wu, Jiajun Wu, Yuhuai Wu, Sang Michael Xie, Michihiro Yasunaga, Jiaxuan You, Matei Zaharia, Michael Zhang, Tianyi Zhang, Xikun Zhang, Yuhui Zhang, Lucia Zheng, Kaitlyn Zhou, Percy Liang
+Key: UZ9PHM9K
+  1. Comment: Authored by the Center for Research on Foundation Models (CRFM) at the Stanford Institute for Human-Centered Artificial Intelligence (HAI)
+
+On the Planning Abilities of Large Language Models (A Critical Investigation with a Proposed Benchmark) — Karthik Valmeekam, Sarath Sreedharan, Matthew Marquez, Alberto Olmo, Subbarao Kambhampati
+Key: C8CPVT4V
+  1. Comment: arXiv admin note: text overlap with arXiv:2206.10498
+
+On the Weaknesses of Reinforcement Learning for Neural Machine Translation — Leshem Choshen, Lior Fox, Zohar Aizenbud, Omri Abend
+Key: F2P7SK76
+  1. Comment: Accepted to ICLR 2020 (matching content, different style)
+
+Open Sesame: Getting Inside BERT's Linguistic Knowledge — Yongjie Lin, Yi Chern Tan, Robert Frank
+Key: ZZCIVZTG
+  1. Extracted Annotations
+may *no* longer be
+(note on p. 6)
+
+Open-domain clarification question generation without question examples — Julia White, Gabriel Poesia, Robert Hawkins, Dorsa Sadigh, Noah Goodman
+Key: DSNJRCN9
+  1. Comment: EMNLP 2021
+
+OPT-IML: Scaling Language Model Instruction Meta Learning through the Lens of Generalization — Srinivasan Iyer, Xi Victoria Lin, Ramakanth Pasunuru, Todor Mihaylov, Daniel Simig, Ping Yu, Kurt Shuster, Tianlu Wang, Qing Liu, Punit Singh Koura, Xian Li, Brian O'Horo, Gabriel Pereyra, Jeff Wang, Christopher Dewan, Asli Celikyilmaz, Luke Zettlemoyer, Ves Stoyanov
+Key: SJMXNM9E
+  1. Comment: 56 pages. v2->v3: fix OPT-30B evaluation results across benchmarks (previously we reported lower performance of this model due to an evaluation pipeline bug)
+
+OS-Copilot: Towards Generalist Computer Agents with Self-Improvement — Zhiyong Wu, Chengcheng Han, Zichen Ding, Zhenmin Weng, Zhoumianze Liu, Shunyu Yao, Tao Yu, Lingpeng Kong
+Key: 2DNBFKL9
+  1. Comment: Project page: https://os-copilot.github.io
+
+Perceiver: General Perception with Iterative Attention — Andrew Jaegle, Felix Gimeno, Andrew Brock, Andrew Zisserman, Oriol Vinyals, Joao Carreira
+Key: A2UH2KGM
+  1. Comment: ICML 2021
+
+PersonaGym: Evaluating Persona Agents and LLMs — Vinay Samuel, Henry Peng Zou, Yue Zhou, Shreyas Chaudhari, Ashwin Kalyan, Tanmay Rajpurohit, Ameet Deshpande, Karthik Narasimhan, Vishvak Murahari
+Key: TG87V69Y
+  1. Comment: 21 pages, 5 figures
+
+Planning without Search: Refining Frontier LLMs with Offline Goal-Conditioned RL — Joey Hong, Anca Dragan, Sergey Levine
+Key: W2UKVRVA
+  1. Comment: 18 pages, 4 figures, 2 tables
+
+Playing 20 Question Game with Policy-Based Reinforcement Learning — Huang Hu, Xianchao Wu, Bingfeng Luo, Chongyang Tao, Can Xu, Wei Wu, Zhan Chen
+Key: J5BVMWYC
+  1. Comment: Accepted by EMNLP 2018
+
+Playing Atari with Deep Reinforcement Learning — Volodymyr Mnih, Koray Kavukcuoglu, David Silver, Alex Graves, Ioannis Antonoglou, Daan Wierstra, Martin Riedmiller
+Key: 8FQEEPVP
+  1. Comment: NIPS Deep Learning Workshop 2013
+
+Pointer Graph Networks — Petar Veličković, Lars Buesing, Matthew C. Overlan, Razvan Pascanu, Oriol Vinyals, Charles Blundell
+Key: 7EISN884
+  1. Comment: To appear at NeurIPS 2020 (Spotlight talk)
+
+Position: The AI Conference Peer Review Crisis Demands Author Feedback and Reviewer Rewards — Jaeho Kim, Yunseok Lee, Seulki Lee
+Key: BT9W9MII
+  1. Comment: ICML2025 Position Track Oral
+
+Prompting ELECTRA: Few-Shot Learning with Discriminative Pre-Trained Models — Mengzhou Xia, Mikel Artetxe, Jingfei Du, Danqi Chen, Ves Stoyanov
+Key: ZALZMFE4
+  1. Comment: The code is available at https://github.com/facebookresearch/ELECTRA-Fewshot-Learning
+
+ProtTrans: Towards Cracking the Language of Life's Code Through Self-Supervised Deep Learning and High Performance Computing — Ahmed Elnaggar, Michael Heinzinger, Christian Dallago, Ghalia Rihawi, Yu Wang, Llion Jones, Tom Gibbs, Tamas Feher, Christoph Angerer, Martin Steinegger, Debsindhu Bhowmik, Burkhard Rost
+Key: HP3FJKXI
+  1. Comment: 17 pages, 9 figures, 4 tables
+
+QA-GNN: Reasoning with Language Models and Knowledge Graphs for Question Answering — Michihiro Yasunaga, Hongyu Ren, Antoine Bosselut, Percy Liang, Jure Leskovec
+Key: 3JY86S5U
+  1. Comment: NAACL 2021. Code & data available at https://github.com/michiyasunaga/qagnn
+
+QUEST: A Retrieval Dataset of Entity-Seeking Queries with Implicit Set Operations — Chaitanya Malaviya, Peter Shaw, Ming-Wei Chang, Kenton Lee, Kristina Toutanova
+Key: 4T3U8UQU
+  1. Comment: ACL 2023; Dataset available at https://github.com/google-research/language/tree/master/language/quest
+
+RAT-SQL: Relation-Aware Schema Encoding and Linking for Text-to-SQL Parsers — Bailin Wang, Richard Shin, Xiaodong Liu, Oleksandr Polozov, Matthew Richardson
+Key: JCPN5BFE
+  1. Comment: ACL 2020 camera-ready; 12 pages, 5 figures, 7 tables. arXiv admin note: text overlap with arXiv:1906.11790
+
+Reading and Acting while Blindfolded: The Need for Semantics in Text Game Agents — Shunyu Yao, Karthik Narasimhan, Matthew Hausknecht
+Key: 4AMU8VUU
+  1. Comment: NAACL 2021. Project page: https://blindfolded.cs.princeton.edu
+
+RealTime QA: What's the Answer Right Now? — Jungo Kasai, Keisuke Sakaguchi, Yoichi Takahashi, Ronan Le Bras, Akari Asai, Xinyan Yu, Dragomir Radev, Noah A. Smith, Yejin Choi, Kentaro Inui
+Key: E3TPNFTZ
+  1. Comment: RealTime QA Website: https://realtimeqa.github.io/
+
+Reasoning Like Program Executors — Xinyu Pi, Qian Liu, Bei Chen, Morteza Ziyadi, Zeqi Lin, Yan Gao, Qiang Fu, Jian-Guang Lou, Weizhu Chen
+Key: KWF7IDFV
+  1. Comment: Work in progress.The first two authors contributed equally
+
+Reasoning Models Can Be Effective Without Thinking — Wenjie Ma, Jingxuan He, Charlie Snell, Tyler Griggs, Sewon Min, Matei Zaharia
+Key: V93TL65M
+  1. Comment: 33 pages, 7 main figures, 2 tables
+
+Reasoning with Language Model is Planning with World Model — Shibo Hao, Yi Gu, Haodi Ma, Joshua Jiahua Hong, Zhen Wang, Daisy Zhe Wang, Zhiting Hu
+Key: 322WKIRD
+  1. Comment: EMNLP 2023. Code is available at https://github.com/Ber666/llm-reasoners
+
+Recent Advances in Deep Learning Based Dialogue Systems: A Systematic Survey — Jinjie Ni, Tom Young, Vlad Pandelea, Fuzhao Xue, Erik Cambria
+Key: 5G748WBH
+  1. Comment: 80 pages, 17 figures
+
+Reference-Centric Models for Grounded Collaborative Dialogue — Daniel Fried, Justin T. Chiu, Dan Klein
+Key: ZR3UE95D
+  1. Comment: EMNLP 2021
+
+Reflexion: Language Agents with Verbal Reinforcement Learning — Noah Shinn, Federico Cassano, Beck Labash, Ashwin Gopinath, Karthik Narasimhan, Shunyu Yao
+Key: CNUUWS55
+  1. Comment: v3 contains additional citations
+
+Reformer: The Efficient Transformer — Nikita Kitaev, Łukasz Kaiser, Anselm Levskaya
+Key: WYKV7UXR
+  1. Comment: ICLR 2020
+
+Reinforcement Learning for Reasoning in Large Language Models with One Training Example — Yiping Wang, Qing Yang, Zhiyuan Zeng, Liliang Ren, Lucas Liu, Baolin Peng, Hao Cheng, Xuehai He, Kuan Wang, Jianfeng Gao, Weizhu Chen, Shuohang Wang, Simon Shaolei Du, Yelong Shen
+Key: 56WJPTUM
+  1. Comment: 28 pages, 12 figures, link: https://github.com/ypwang61/One-Shot-RLVR
+
+Rethinking Positional Encoding in Language Pre-training — Guolin Ke, Di He, Tie-Yan Liu
+Key: K9Y3745B
+  1. Comment: refine writing; update down-stream results due to bug fix
+
+Rethinking the Role of Demonstrations: What Makes In-Context Learning Work? — Sewon Min, Xinxi Lyu, Ari Holtzman, Mikel Artetxe, Mike Lewis, Hannaneh Hajishirzi, Luke Zettlemoyer
+Key: 643MJU9C
+  1. Comment: 14 pages; 11 figures; Code available at https://github.com/Alrope123/rethinking-demonstrations
+
+Retrieval Augmented Fact Verification by Synthesizing Contrastive Arguments — Zhenrui Yue, Huimin Zeng, Lanyu Shang, Yifan Liu, Yang Zhang, Dong Wang
+Key: SWGD76AN
+  1. Comment: Accepted to ACL 2024
+
+Revisiting Few-sample BERT Fine-tuning — Tianyi Zhang, Felix Wu, Arzoo Katiyar, Kilian Q. Weinberger, Yoav Artzi
+Key: LFV78LH3
+  1. Comment: Code available at https://github.com/asappresearch/revisit-bert-finetuning
+
+Revisiting Semi-Supervised Learning with Graph Embeddings — Zhilin Yang, William W. Cohen, Ruslan Salakhutdinov
+Key: QADPZ2CG
+  1. Comment: ICML 2016
+
+RL$^2$: Fast Reinforcement Learning via Slow Reinforcement Learning — Yan Duan, John Schulman, Xi Chen, Peter L. Bartlett, Ilya Sutskever, Pieter Abbeel
+Key: DNEFIRXU
+  1. Comment: 14 pages. Under review as a conference paper at ICLR 2017
+
+Robots That Ask For Help: Uncertainty Alignment for Large Language Model Planners — Allen Z. Ren, Anushri Dixit, Alexandra Bodrova, Sumeet Singh, Stephen Tu, Noah Brown, Peng Xu, Leila Takayama, Fei Xia, Jake Varley, Zhenjia Xu, Dorsa Sadigh, Andy Zeng, Anirudha Majumdar
+Key: 8ME6SHLB
+  1. Comment: Conference on Robot Learning (CoRL) 2023, Oral Presentation
+
+RotatE: Knowledge Graph Embedding by Relational Rotation in Complex Space — Zhiqing Sun, Zhi-Hong Deng, Jian-Yun Nie, Jian Tang
+Key: 4I6RHBKQ
+  1. Comment: Accepted to ICLR 2019
+
+s1: Simple test-time scaling — Niklas Muennighoff, Zitong Yang, Weijia Shi, Xiang Lisa Li, Li Fei-Fei, Hannaneh Hajishirzi, Luke Zettlemoyer, Percy Liang, Emmanuel Candès, Tatsunori Hashimoto
+Key: CNWPDVJ3
+  1. Comment: 46 pages (9 main), 10 figures, 14 tables
+
+Scalable Multi-Hop Relational Reasoning for Knowledge-Aware Question Answering — Yanlin Feng, Xinyue Chen, Bill Yuchen Lin, Peifeng Wang, Jun Yan, Xiang Ren
+Key: GB4K92G5
+  1. Comment: Accepted to EMNLP 2020. Project page: https://github.com/INK-USC/MHGRN
+
+Scaling Instruction-Finetuned Language Models — Hyung Won Chung, Le Hou, Shayne Longpre, Barret Zoph, Yi Tay, William Fedus, Yunxuan Li, Xuezhi Wang, Mostafa Dehghani, Siddhartha Brahma, Albert Webson, Shixiang Shane Gu, Zhuyun Dai, Mirac Suzgun, Xinyun Chen, Aakanksha Chowdhery, Alex Castro-Ros, Marie Pellat, Kevin Robinson, Dasha Valter, Sharan Narang, Gaurav Mishra, Adams Yu, Vincent Zhao, Yanping Huang, Andrew Dai, Hongkun Yu, Slav Petrov, Ed H. Chi, Jeff Dean, Jacob Devlin, Adam Roberts, Denny Zhou, Quoc V. Le, Jason Wei
+Key: 222IMJAM
+  1. Comment: Public checkpoints: https://huggingface.co/docs/transformers/model_doc/flan-t5
+
+Scaling Laws for Neural Language Models — Jared Kaplan, Sam McCandlish, Tom Henighan, Tom B. Brown, Benjamin Chess, Rewon Child, Scott Gray, Alec Radford, Jeffrey Wu, Dario Amodei
+Key: 9S3C6KC4
+  1. Comment: 19 pages, 15 figures
+
+Scaling laws for single-agent reinforcement learning — Jacob Hilton, Jie Tang, John Schulman
+Key: HE87HVJC
+  1. Comment: 33 pages
+
+Search-in-the-Chain: Interactively Enhancing Large Language Models with Search for Knowledge-intensive Tasks — Shicheng Xu, Liang Pang, Huawei Shen, Xueqi Cheng, Tat-Seng Chua
+Key: MU4N78QC
+  1. Comment: Accepted by WWW 2024
+
+Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning — Bowen Jin, Hansi Zeng, Zhenrui Yue, Jinsung Yoon, Sercan Arik, Dong Wang, Hamed Zamani, Jiawei Han
+Key: UDI4GFRE
+  1. Comment: 31 pages
+
+Self-Instruct: Aligning Language Model with Self Generated Instructions — Yizhong Wang, Yeganeh Kordi, Swaroop Mishra, Alisa Liu, Noah A. Smith, Daniel Khashabi, Hannaneh Hajishirzi
+Key: D2T5FSNS
+  1. Comment: work in progress
+
+Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection — Akari Asai, Zeqiu Wu, Yizhong Wang, Avirup Sil, Hannaneh Hajishirzi
+Key: ISWRA92P
+  1. Comment: 30 pages, 2 figures, 12 tables
+
+Semi-Supervised Classification with Graph Convolutional Networks — Thomas N. Kipf, Max Welling
+Key: F8FWIV9E
+  1. Comment: Published as a conference paper at ICLR 2017
+
+Set the Clock: Temporal Alignment of Pretrained Language Models — Bowen Zhao, Zander Brumbaugh, Yizhong Wang, Hannaneh Hajishirzi, Noah A. Smith
+Key: VVBNMXTG
+  1. Comment: 25 pages, 7 figures. Our code and data will be available at https://github.com/yizhongw/llm-temporal-alignment
+
+SFT Memorizes, RL Generalizes: A Comparative Study of Foundation Model Post-training — Tianzhe Chu, Yuexiang Zhai, Jihan Yang, Shengbang Tong, Saining Xie, Dale Schuurmans, Quoc V. Le, Sergey Levine, Yi Ma
+Key: QVQFN9RA
+  1. Comment: Website at https://tianzhechu.com/SFTvsRL
+
+SILO Language Models: Isolating Legal Risk In a Nonparametric Datastore — Sewon Min, Suchin Gururangan, Eric Wallace, Hannaneh Hajishirzi, Noah A. Smith, Luke Zettlemoyer
+Key: 87TXSQKN
+  1. Comment: 27 pages; 6 figures. Code, models, and data available at https://github.com/kernelmachine/silo-lm
+
+Simplifying Model-based RL: Learning Representations, Latent-space Models, and Policies with One Objective — Raj Ghugare, Homanga Bharadhwaj, Benjamin Eysenbach, Sergey Levine, Ruslan Salakhutdinov
+Key: HMYDMQI2
+  1. Comment: 9 pages (without references and appendix), 17 figures, 25 Pages (total), Project website with code: \url{https://alignedlatentmodels.github.io/}
+
+Skill Induction and Planning with Latent Language — Pratyusha Sharma, Antonio Torralba, Jacob Andreas
+Key: IQ3I9TMG
+  1. Comment: 14 pages, 7 figures
+
+Source-Aware Training Enables Knowledge Attribution in Language Models — Muhammad Khalifa, David Wadden, Emma Strubell, Honglak Lee, Lu Wang, Iz Beltagy, Hao Peng
+Key: L8U4CTSM
+  1. Comment: COLM '24
+
+Sparse, Dense, and Attentional Representations for Text Retrieval — Yi Luan, Jacob Eisenstein, Kristina Toutanova, Michael Collins
+Key: 4SA32HWA
+  1. Comment: To appear in TACL 2020. The arXiv version is a pre-MIT Press publication version
+
+Spider: A Large-Scale Human-Labeled Dataset for Complex and Cross-Domain Semantic Parsing and Text-to-SQL Task — Tao Yu, Rui Zhang, Kai Yang, Michihiro Yasunaga, Dongxu Wang, Zifan Li, James Ma, Irene Li, Qingning Yao, Shanelle Roman, Zilin Zhang, Dragomir R Radev
+Key: DK3MSHXJ
+  1. Extracted Annotations
+Does this mean semantic parsers don't need to generate diverse results?
+(note on p. 4)
+
+Stop Explaining Black Box Machine Learning Models for High Stakes Decisions and Use Interpretable Models Instead — Cynthia Rudin
+Key: EQGMZJIX
+  1. Comment: Author's pre-publication version of a 2019 Nature Machine Intelligence article. Shorter Version was published in NIPS 2018 Workshop on Critiquing and Correcting Trends in Machine Learning. Expands also on NSF Statistics at a Crossroads Webinar
+
+Structure-Augmented Text Representation Learning for Efficient Knowledge Graph Completion — Bo Wang, Tao Shen, Guodong Long, Tianyi Zhou, Yi Chang
+Key: N6MY9H8I
+  1. Comment: 12 pages, WWW'21, April19-23, 2021, Ljubljana, Slovenia
+
+Super-NaturalInstructions: Generalization via Declarative Instructions on 1600+ NLP Tasks — Yizhong Wang, Swaroop Mishra, Pegah Alipoormolabashi, Yeganeh Kordi, Amirreza Mirzaei, Anjana Arunkumar, Arjun Ashok, Arut Selvan Dhanasekaran, Atharva Naik, David Stap, Eshaan Pathak, Giannis Karamanolakis, Haizhi Gary Lai, Ishan Purohit, Ishani Mondal, Jacob Anderson, Kirby Kuznia, Krima Doshi, Maitreya Patel, Kuntal Kumar Pal, Mehrad Moradshahi, Mihir Parmar, Mirali Purohit, Neeraj Varshney, Phani Rohitha Kaza, Pulkit Verma, Ravsehaj Singh Puri, Rushang Karia, Shailaja Keyur Sampat, Savan Doshi, Siddhartha Mishra, Sujan Reddy, Sumanta Patro, Tanay Dixit, Xudong Shen, Chitta Baral, Yejin Choi, Noah A. Smith, Hannaneh Hajishirzi, Daniel Khashabi
+Key: PS6NINH7
+  1. Comment: Accepted to EMNLP 2022, 25 pages
+
+Superintelligent Agents Pose Catastrophic Risks: Can Scientist AI Offer a Safer Path? — Yoshua Bengio, Michael Cohen, Damiano Fornasiere, Joumana Ghosn, Pietro Greiner, Matt MacDermott, Sören Mindermann, Adam Oberman, Jesse Richardson, Oliver Richardson, Marc-Antoine Rondeau, Pierre-Luc St-Charles, David Williams-King
+Key: 6SKTC74B
+  1. Comment: v2 with fixed formatting for URLs and hyperlinks
+
+SwiftSage: A Generative Agent with Fast and Slow Thinking for Complex Interactive Tasks — Bill Yuchen Lin, Yicheng Fu, Karina Yang, Prithviraj Ammanabrolu, Faeze Brahman, Shiyu Huang, Chandra Bhagavatula, Yejin Choi, Xiang Ren
+Key: CAEXMYTQ
+  1. Comment: Project website: https://yuchenlin.xyz/swiftsage/
+
+Synapse: Trajectory-as-Exemplar Prompting with Memory for Computer Control — Longtao Zheng, Rundong Wang, Xinrun Wang, Bo An
+Key: SQP99ZRI
+  1. Comment: ICLR 2024. Project page: https://ltzheng.github.io/Synapse
+
+Synthetic continued pretraining — Zitong Yang, Neil Band, Shuangping Li, Emmanuel Candès, Tatsunori Hashimoto
+Key: 58EFYIGM
+  1. Comment: Updated organization of experimental results and methods introduction. Released the dataset and model weights artifact
+
+Text-to-LoRA: Instant Transformer Adaption — Rujikorn Charakorn, Edoardo Cetin, Yujin Tang, Robert Tjarko Lange
+Key: RA2PYSBJ
+  1. Comment: Accepted at ICML 2025
+
+The CLRS Algorithmic Reasoning Benchmark — Petar Veličković, Adrià Puigdomènech Badia, David Budden, Razvan Pascanu, Andrea Banino, Misha Dashevskiy, Raia Hadsell, Charles Blundell
+Key: 4GHQTRNJ
+  1. Comment: To appear in ICML 2022. 19 pages, 4 figures
+
+The Lottery Ticket Hypothesis for Pre-trained BERT Networks — Tianlong Chen, Jonathan Frankle, Shiyu Chang, Sijia Liu, Yang Zhang, Zhangyang Wang, Michael Carbin
+Key: SNJ2KZC7
+  1. Comment: NeurIPS 2020
+
+The Neural Data Router: Adaptive Control Flow in Transformers Improves Systematic Generalization — Róbert Csordás, Kazuki Irie, Jürgen Schmidhuber
+Key: ID7WBBYN
+  1. Comment: Accepted to ICLR 2022
+
+The Neuro-Symbolic Concept Learner: Interpreting Scenes, Words, and Sentences From Natural Supervision — Jiayuan Mao, Chuang Gan, Pushmeet Kohli, Joshua B. Tenenbaum, Jiajun Wu
+Key: I4786C5T
+  1. Extracted Annotations
+what accuracy
+(note on p. 19)
+
+The Next Decade in AI: Four Steps Towards Robust Artificial Intelligence — Gary Marcus
+Key: LGDUU5YQ
+  1. Comment: 5 figures
+
+The Power of Scale for Parameter-Efficient Prompt Tuning — Brian Lester, Rami Al-Rfou, Noah Constant
+Key: GMCN36PG
+  1. Comment: Accepted to EMNLP 2021
+
+The Rise and Potential of Large Language Model Based Agents: A Survey — Zhiheng Xi, Wenxiang Chen, Xin Guo, Wei He, Yiwen Ding, Boyang Hong, Ming Zhang, Junzhe Wang, Senjie Jin, Enyu Zhou, Rui Zheng, Xiaoran Fan, Xiao Wang, Limao Xiong, Qin Liu, Yuhao Zhou, Weiran Wang, Changhao Jiang, Yicheng Zou, Xiangyang Liu, Zhangyue Yin, Shihan Dou, Rongxiang Weng, Wensen Cheng, Qi Zhang, Wenjuan Qin, Yongyan Zheng, Xipeng Qiu, Xuanjing Huan, Tao Gui
+Key: 9JE88FIJ
+  1. Comment: 86 pages, 12 figures
+
+The Surprising Effectiveness of Test-Time Training for Abstract Reasoning — Ekin Akyürek, Mehul Damani, Linlu Qiu, Han Guo, Yoon Kim, Jacob Andreas
+Key: HEAFGNP7
+  1. Comment: Preprint
+
+The Unreliability of Explanations in Few-shot Prompting for Textual Reasoning — Xi Ye, Greg Durrett
+Key: IIJSZKUV
+  1. Comment: NeurIPS 2022
+
+The Unstoppable Rise of Computational Linguistics in Deep Learning — James Henderson
+Key: LGMZIPHI
+  1. Comment: 13 pages. Accepted for publication at ACL 2020, in the theme track
+
+Theoretical Limitations of Self-Attention in Neural Sequence Models — Michael Hahn
+Key: 7GRLXAGX
+  1. Comment: Accepted by: Transactions of the Association for Computational Linguistics
+
+Thinking Like Transformers — Gail Weiss, Yoav Goldberg, Eran Yahav
+Key: DFSBRG7J
+  1. Comment: ICML 2021
+
+Thinking vs. Doing: Agents that Reason by Scaling Test-Time Interaction — Junhong Shen, Hao Bai, Lunjun Zhang, Yifei Zhou, Amrith Setlur, Shengbang Tong, Diego Caples, Nan Jiang, Tong Zhang, Ameet Talwalkar, Aviral Kumar
+Key: 5BFBWX2Z
+  1. Comment: Fixed typo in Figure 6 and Conclusion
+
+TnT-LLM: Text Mining at Scale with Large Language Models — Mengting Wan, Tara Safavi, Sujay Kumar Jauhar, Yujin Kim, Scott Counts, Jennifer Neville, Siddharth Suri, Chirag Shah, Ryen W. White, Longqi Yang, Reid Andersen, Georg Buscher, Dhruv Joshi, Nagu Rangan
+Key: PJ7P3LEU
+  1. Comment: 9 pages main content, 8 pages references and appendix
+
+To Build Our Future, We Must Know Our Past: Contextualizing Paradigm Shifts in Natural Language Processing — Sireesh Gururaja, Amanda Bertsch, Clara Na, David Gray Widder, Emma Strubell
+Key: Z74KPSZ5
+  1. Comment: Accepted to EMNLP 2023
+
+Towards End-to-End Learning for Dialog State Tracking and Management using Deep Reinforcement Learning — Tiancheng Zhao, Maxine Eskenazi
+Key: UHUXISVJ
+  1. Comment: In proceeding of SIGDIAL 2016. Added changes based-on peer review, including: 1. Added references, 2. fixed typos in text and figures, 3. added minor change to introduction
+
+Towards End-to-End Reinforcement Learning of Dialogue Agents for Information Access — Bhuwan Dhingra, Lihong Li, Xiujun Li, Jianfeng Gao, Yun-Nung Chen, Faisal Ahmed, Li Deng
+Key: SA3EU2U4
+  1. Comment: Accepted at ACL 2017
+
+Towards Information-Seeking Agents — Philip Bachman, Alessandro Sordoni, Adam Trischler
+Key: BTZ9PU95
+  1. Comment: Under review for ICLR 2017
+
+Towards mental time travel: a hierarchical memory for reinforcement learning agents — Andrew Kyle Lampinen, Stephanie C. Y. Chan, Andrea Banino, Felix Hill
+Key: 8SWT8XM7
+  1. Comment: NeurIPS 2021; 10 pages main text; 29 pages total
+
+Towards Revealing the Mystery behind Chain of Thought: A Theoretical Perspective — Guhao Feng, Bohang Zhang, Yuntian Gu, Haotian Ye, Di He, Liwei Wang
+Key: 969GN68V
+  1. Comment: 38 pages; This version (V3) polishes the proofs for better readability
+
+Tracing Knowledge in Language Models Back to the Training Data — Ekin Akyürek, Tolga Bolukbasi, Frederick Liu, Binbin Xiong, Ian Tenney, Jacob Andreas, Kelvin Guu
+Key: G62G3S98
+  1. Comment: 14 pages, 5 Tables, 5 Figures
+
+Training Tips for the Transformer Model — Martin Popel, Ondřej Bojar
+Key: XIUGFMFV
+  1. Comment: This is the version published in PBML (https://ufal.mff.cuni.cz/pbml/110/art-popel-bojar.pdf)
+
+Transferring Robustness for Graph Neural Network Against Poisoning Attacks — Xianfeng Tang, Yandong Li, Yiwei Sun, Huaxiu Yao, Prasenjit Mitra, Suhang Wang
+Key: 9KWK3AX2
+  1. Comment: Accepted by WSDM 2020. Code and data: https://github.com/tangxianfeng/PA-GNN
+
+Translating Neuralese — Jacob Andreas, Anca Dragan, Dan Klein
+Key: AME6GPK6
+  1. Comment: Fixes typos and cleans ups some model presentation details
+
+Tree of Thoughts: Deliberate Problem Solving with Large Language Models — Shunyu Yao, Dian Yu, Jeffrey Zhao, Izhak Shafran, Thomas L. Griffiths, Yuan Cao, Karthik Narasimhan
+Key: AUI736WT
+  1. Comment: Code repo with all prompts: https://github.com/ysymyth/tree-of-thought-llm
+
+Uncertainty of Thoughts: Uncertainty-Aware Planning Enhances Information Seeking in Large Language Models — Zhiyuan Hu, Chumin Liu, Xidong Feng, Yilun Zhao, See-Kiong Ng, Anh Tuan Luu, Junxian He, Pang Wei Koh, Bryan Hooi
+Key: 8TRIX5DX
+  1. Comment: Under review
+
+Understanding Contrastive Representation Learning through Alignment and Uniformity on the Hypersphere — Tongzhou Wang, Phillip Isola
+Key: J6UZ33M2
+  1. Comment: International Conference on Machine Learning (ICML), 2020
+
+Understanding the World Through Action — Sergey Levine
+Key: R58BVREL
+  1. Comment: Published in Conference on Robot Learning (CoRL) 2021, Blue Sky Track
+
+Unified Pragmatic Models for Generating and Following Instructions — Daniel Fried, Jacob Andreas, Dan Klein
+Key: LLP9I2DV
+  1. Comment: NAACL 2018, camera-ready version
+
+Universal Language Model Fine-tuning for Text Classification — Jeremy Howard, Sebastian Ruder
+Key: DPW22VKY
+  1. Comment: ACL 2018, fixed denominator in Equation 3, line 3
+
+Unsupervised Commonsense Question Answering with Self-Talk — Vered Shwartz, Peter West, Ronan Le Bras, Chandra Bhagavatula, Yejin Choi
+Key: MG67XMMI
+  1. Comment: EMNLP 2020
+
+ViLBERT: Pretraining Task-Agnostic Visiolinguistic Representations for Vision-and-Language Tasks — Jiasen Lu, Dhruv Batra, Devi Parikh, Stefan Lee
+Key: HD66X3BT
+  1. Comment: 11 pages, 5 figures
+
+VirTex: Learning Visual Representations from Textual Annotations — Karan Desai, Justin Johnson
+Key: AU6RA5PL
+  1. Comment: Code available at https://github.com/kdexd/virtex
+
+VisualBERT: A Simple and Performant Baseline for Vision and Language — Liunian Harold Li, Mark Yatskar, Da Yin, Cho-Jui Hsieh, Kai-Wei Chang
+Key: VCDA28LK
+  1. Comment: Work in Progress
+
+Voyager: An Open-Ended Embodied Agent with Large Language Models — Guanzhi Wang, Yuqi Xie, Yunfan Jiang, Ajay Mandlekar, Chaowei Xiao, Yuke Zhu, Linxi Fan, Anima Anandkumar
+Key: XY32UPHX
+  1. Comment: Project website and open-source codebase: https://voyager.minedojo.org/
+
+WebArena: A Realistic Web Environment for Building Autonomous Agents — Shuyan Zhou, Frank F. Xu, Hao Zhu, Xuhui Zhou, Robert Lo, Abishek Sridhar, Xianyi Cheng, Tianyue Ou, Yonatan Bisk, Daniel Fried, Uri Alon, Graham Neubig
+Key: SDAWMLLN
+  1. Comment: Our code, data, environment reproduction resources, and video demonstrations are publicly available at https://webarena.dev/
+
+WebGPT: Browser-assisted question-answering with human feedback — Reiichiro Nakano, Jacob Hilton, Suchir Balaji, Jeff Wu, Long Ouyang, Christina Kim, Christopher Hesse, Shantanu Jain, Vineet Kosaraju, William Saunders, Xu Jiang, Karl Cobbe, Tyna Eloundou, Gretchen Krueger, Kevin Button, Matthew Knight, Benjamin Chess, John Schulman
+Key: G8IDYEJS
+  1. Comment: 32 pages
+
+WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents — Shunyu Yao, Howard Chen, John Yang, Karthik Narasimhan
+Key: MAND43BD
+  1. Comment: Project page with code, data, demos: https://webshop-pnlp.github.io. v2 adds transfer to eBay
+
+What Artificial Neural Networks Can Tell Us About Human Language Acquisition — Alex Warstadt, Samuel R. Bowman
+Key: F8UXIX76
+  1. Comment: To appear in Algebraic Structures in Natural Language. Shalom Lappin & Jean-Philippe Bernardy, editors. Taylor & Francis
+
+What do you learn from context? Probing for sentence structure in contextualized word representations — Ian Tenney, Patrick Xia, Berlin Chen, Alex Wang, Adam Poliak, R Thomas McCoy, Najoung Kim, Benjamin Van Durme, Samuel R Bowman, Dipanjan Das, Ellie Pavlick, Google AI Language
+Key: ESASWGH7
+  1. Extracted Annotations
+not really
+(note on p. 9)
+
+What Should I Ask? Using Conversationally Informative Rewards for Goal-Oriented Visual Dialog — Pushkar Shukla, Carlos Elmadjian, Richika Sharan, Vivek Kulkarni, Matthew Turk, William Yang Wang
+Key: P6AAWPXZ
+  1. Comment: Accepted to ACL 2019
+
+What's In My Big Data? — Yanai Elazar, Akshita Bhagia, Ian Magnusson, Abhilasha Ravichander, Dustin Schwenk, Alane Suhr, Pete Walsh, Dirk Groeneveld, Luca Soldaini, Sameer Singh, Hanna Hajishirzi, Noah A. Smith, Jesse Dodge
+Key: 434WPEFS
+  1. Comment: Published at ICLR 2024 spotlight
+
+When Can Model-Free Reinforcement Learning be Enough for Thinking? — Josiah P. Hanna, Nicholas E. Corrado
+Key: LSANTEVD
+  1. Comment: 15 pages, 3 figures
+
+Winoground: Probing Vision and Language Models for Visio-Linguistic Compositionality — Tristan Thrush, Ryan Jiang, Max Bartolo, Amanpreet Singh, Adina Williams, Douwe Kiela, Candace Ross
+Key: C459H68W
+  1. Comment: CVPR 2022
+
+Word meaning in minds and machines — Brenden M. Lake, Gregory L. Murphy
+Key: EEB4ZHPD
+  1. Comment: In press at Psychological Review
+

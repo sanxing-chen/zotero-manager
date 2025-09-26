@@ -1,0 +1,12 @@
+[project]
+name = "zotero"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "requests>=2.32.0",
+    "openai>=1.0.0",
+    "pyzotero<1.5",
+    "matplotlib>=3.7",
+]

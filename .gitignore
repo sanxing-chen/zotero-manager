@@ -1,0 +1,15 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Zotero
+notes.txt
+interest_trends_2018_2025.png
+interest_items_2018_2025.json
